@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:01:12.597271+00:00",
+  "generated_at": "2026-12-31T22:53:36.495449+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,23 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 119,
-      "ai_disclosed": 86,
-      "disclosed_share_pct": 72.3,
-      "unknown_or_unreleased": 81
+      "checked_released_games": 125,
+      "ai_disclosed": 90,
+      "disclosed_share_pct": 72.0,
+      "unknown_or_unreleased": 85
     },
     "daily": [
       {
+        "date": "2027-01-01",
+        "checked": 1,
+        "disclosed": 1,
+        "share_pct": 100.0
+      },
+      {
         "date": "2026-12-31",
-        "checked": 114,
-        "disclosed": 82,
-        "share_pct": 71.9
+        "checked": 119,
+        "disclosed": 85,
+        "share_pct": 71.4
       },
       {
         "date": "2026-12-30",
@@ -33,27 +39,27 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 82,
-          "disclosed": 60,
-          "share_pct": 73.2
+          "checked": 86,
+          "disclosed": 63,
+          "share_pct": 73.3
         },
         {
           "genre": "Casual",
-          "checked": 58,
-          "disclosed": 41,
-          "share_pct": 70.7
+          "checked": 61,
+          "disclosed": 43,
+          "share_pct": 70.5
         },
         {
           "genre": "Simulation",
-          "checked": 44,
-          "disclosed": 35,
-          "share_pct": 79.5
+          "checked": 45,
+          "disclosed": 36,
+          "share_pct": 80.0
         },
         {
           "genre": "Action",
-          "checked": 35,
-          "disclosed": 22,
-          "share_pct": 62.9
+          "checked": 37,
+          "disclosed": 24,
+          "share_pct": 64.9
         },
         {
           "genre": "Strategy",
@@ -63,27 +69,27 @@
         },
         {
           "genre": "Early Access",
-          "checked": 25,
-          "disclosed": 20,
-          "share_pct": 80.0
+          "checked": 27,
+          "disclosed": 22,
+          "share_pct": 81.5
         },
         {
           "genre": "Adventure",
-          "checked": 23,
-          "disclosed": 17,
-          "share_pct": 73.9
+          "checked": 25,
+          "disclosed": 19,
+          "share_pct": 76.0
         },
         {
           "genre": "RPG",
-          "checked": 19,
-          "disclosed": 14,
-          "share_pct": 73.7
+          "checked": 21,
+          "disclosed": 15,
+          "share_pct": 71.4
         },
         {
           "genre": "Free To Play",
-          "checked": 17,
-          "disclosed": 12,
-          "share_pct": 70.6
+          "checked": 18,
+          "disclosed": 13,
+          "share_pct": 72.2
         },
         {
           "genre": "Sports",
@@ -93,9 +99,9 @@
         },
         {
           "genre": "Utilities",
-          "checked": 3,
+          "checked": 4,
           "disclosed": 3,
-          "share_pct": 100.0
+          "share_pct": 75.0
         },
         {
           "genre": "Massively Multiplayer",
@@ -137,21 +143,21 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 18,
-          "disclosed": 12,
-          "share_pct": 66.7
+          "checked": 19,
+          "disclosed": 13,
+          "share_pct": 68.4
         },
         {
           "band": "Under $5",
-          "checked": 51,
-          "disclosed": 34,
-          "share_pct": 66.7
+          "checked": 53,
+          "disclosed": 35,
+          "share_pct": 66.0
         },
         {
           "band": "$5-15",
-          "checked": 48,
-          "disclosed": 39,
-          "share_pct": 81.2
+          "checked": 51,
+          "disclosed": 41,
+          "share_pct": 80.4
         },
         {
           "band": "Over $15",
@@ -168,20 +174,33 @@
       ],
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 86,
-        "disclosed_with_snippet": 86,
+        "disclosed_total": 90,
+        "disclosed_with_snippet": 90,
         "mentions": {
-          "art": 61,
-          "audio": 27,
+          "art": 65,
+          "audio": 29,
           "voice": 12,
-          "text": 22,
-          "code": 22,
-          "music": 24,
+          "text": 23,
+          "code": 23,
+          "music": 25,
           "marketing": 19
         }
       }
     },
     "newest_disclosed": [
+      {
+        "appid": 4816410,
+        "name": "Echoes In Static",
+        "release_date": "2027-01-01",
+        "price_usd": 7.99,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Early Access"
+        ],
+        "disclosure_snippet": "AI was used to help make some assets for in game playability being EX-01 and EX-02 to make a basis for the game, these assets however due to topology issues and other issues or missing Model functionality, these models are heavily edited, rigged, and reworked and animated before importing into the engine for correct functionality using Blender. (This Tag is temporary as these assets Mentioned are being reworked to get this tag off of the game, EX-01 has finished his rework and once the official ",
+        "steam_url": "https://store.steampowered.com/app/4816410/"
+      },
       {
         "appid": 5846630,
         "name": "Bomber",
@@ -408,6 +427,19 @@
         ],
         "disclosure_snippet": "various visual assets and promotional materials for One More Egg were created with the assistance of generative AI tools. All AI-generated content was reviewed, refined, and integrated by the developer to ensure consistency with the game's artistic direction and quality standards. No AI content is generated in real-time during the course of the game, and no player input or personal data is transmitted to any generative AI services.",
         "steam_url": "https://store.steampowered.com/app/5817260/"
+      },
+      {
+        "appid": 5808670,
+        "name": "TerryRun",
+        "release_date": "2026-12-31",
+        "price_usd": 4.79,
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie"
+        ],
+        "disclosure_snippet": "This game includes background music and some assets created with the help of AI tools. No AI content is generated while you play.",
+        "steam_url": "https://store.steampowered.com/app/5808670/"
       },
       {
         "appid": 5807810,
@@ -792,36 +824,6 @@
         ],
         "disclosure_snippet": "During development we used generative AI for some harbor illustrations, interface art, the lighthouse icon and three short vocal reactions. AI also assisted with portions of the writing and translations. The game uses these prepared assets throughout play.",
         "steam_url": "https://store.steampowered.com/app/5556550/"
-      },
-      {
-        "appid": 5545360,
-        "name": "Signalling: The Signaller",
-        "release_date": "2026-12-31",
-        "price_usd": 10.79,
-        "genres": [
-          "Indie",
-          "Simulation",
-          "Strategy",
-          "Early Access"
-        ],
-        "disclosure_snippet": "Signalling: The Signaller is designed and built by our team. Its gameplay is modelled on, and inspired by, the real-life control panels and dispatching software that railway signallers and train dispatchers use every day. The railway layouts, timetables, research and simulation are our own work. AI tools were used to help with only a few simple assets: the logo and app icon were drawn as vector art with an AI assistant under our art direction, and the achievement icons and store images were crea",
-        "steam_url": "https://store.steampowered.com/app/5545360/"
-      },
-      {
-        "appid": 5529440,
-        "name": "Movavi Video Editor 2027",
-        "release_date": "2026-12-31",
-        "price_usd": 79.96,
-        "genres": [
-          "Animation & Modeling",
-          "Audio Production",
-          "Design & Illustration",
-          "Software Training",
-          "Utilities",
-          "Video Production"
-        ],
-        "disclosure_snippet": "Movavi Video Editor comes packed with smart AI tools that make video editing even easier: -Automatic subtitle creation saves loads of time by generating captions for you in almost any language. -The AI denoiser automatically cleans up background noise in your audio, so you get clear sound without any hassle. -If you need to remove background, AI does it in just a few clicks \u2013 no green screen required! -With motion tracking, you can easily follow objects or people through your footage, making it ",
-        "steam_url": "https://store.steampowered.com/app/5529440/"
       }
     ]
   }
