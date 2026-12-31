@@ -19,6 +19,7 @@ known apps are never re-fetched, hard stop + backoff on HTTP 429, failures
 recorded as parse_status='unknown' (never guessed as disclosed/not).
 
 Usage: python3 collector.py [--limit 200] [--delay 1.0] [--out data.json]
+       python3 collector.py --regenerate-only   (rebuild data.json from cache)
 """
 import argparse, html as htmlmod, json, re, sqlite3, sys, time
 import urllib.error, urllib.request
@@ -152,6 +153,81 @@ def save(con, row):
     con.commit()
 
 
+KEYWORD_PATTERNS = {
+    "art": r"\b(art|artwork|visuals?|images?|graphics?|assets?)\b",
+    "audio": r"\b(audio|sounds?|sfx)\b",
+    "voice": r"\b(voices?|voiceover|voice-over)\b",
+    "text": r"\b(text|dialogue|dialog|writing|story|narrative)\b",
+    "code": r"\b(code|coding|programming|scripts?)\b",
+    "music": r"\b(music|soundtrack|songs?)\b",
+    "marketing": r"\b(marketing|promotional|store page|capsule)\b",
+}
+
+PRICE_BANDS = ["Free", "Under $5", "$5-15", "Over $15", "Unknown"]
+
+
+def share(disclosed, checked):
+    return round(100 * disclosed / checked, 1) if checked else None
+
+
+def price_band(price):
+    if price is None:
+        return "Unknown"
+    if price == 0:
+        return "Free"
+    if price < 5:
+        return "Under $5"
+    if price <= 15:
+        return "$5-15"
+    return "Over $15"
+
+
+def build_breakdowns(counted, disclosed):
+    """Aggregates over ALL counted games, not the capped newest-50 list."""
+    by_genre = {}
+    for a in counted:
+        genres = json.loads(a["genres"] or "[]") or ["Unknown genre"]
+        for genre in genres:  # multi-genre games count once per genre
+            g = by_genre.setdefault(genre, {"genre": genre, "checked": 0,
+                                            "disclosed": 0})
+            g["checked"] += 1
+            g["disclosed"] += 1 if a["ai_disclosed"] else 0
+    for g in by_genre.values():
+        g["share_pct"] = share(g["disclosed"], g["checked"])
+
+    by_price = {band: {"band": band, "checked": 0, "disclosed": 0}
+                for band in PRICE_BANDS}
+    for a in counted:
+        b = by_price[price_band(a["price_usd"])]
+        b["checked"] += 1
+        b["disclosed"] += 1 if a["ai_disclosed"] else 0
+    for b in by_price.values():
+        b["share_pct"] = share(b["disclosed"], b["checked"])
+
+    with_snippet = [a for a in disclosed if a["disclosure_snippet"]]
+    mentions = {kw: sum(1 for a in with_snippet
+                        if re.search(pat, a["disclosure_snippet"], re.I))
+                for kw, pat in KEYWORD_PATTERNS.items()}
+
+    return {
+        "basis": ("All live-collected released games in the counted set; "
+                  "genre rows multi-count multi-genre games, so genre "
+                  "checked sums exceed the headline total. Price bands "
+                  "partition the counted set exactly."),
+        "by_genre": sorted(by_genre.values(),
+                           key=lambda g: (-g["checked"], g["genre"])),
+        "by_price_band": [by_price[band] for band in PRICE_BANDS],
+        "disclosure_keyword_mentions": {
+            "note": ("Games whose disclosure text mentions each theme; one "
+                     "game can mention several. Denominator is disclosed "
+                     "games with disclosure text."),
+            "disclosed_total": len(disclosed),
+            "disclosed_with_snippet": len(with_snippet),
+            "mentions": mentions,
+        },
+    }
+
+
 def build_output(con):
     rows = con.execute("SELECT * FROM apps").fetchall()
     cols = [c[0] for c in con.execute("SELECT * FROM apps LIMIT 0").description]
@@ -190,6 +266,7 @@ def build_output(con):
                 "unknown_or_unreleased": len(apps) - len(counted),
             },
             "daily": [daily[k] for k in sorted(daily, reverse=True)],
+            "breakdowns": build_breakdowns(counted, disclosed),
             "newest_disclosed": [{
                 "appid": a["appid"], "name": a["name"],
                 "release_date": a["release_date"], "price_usd": a["price_usd"],
@@ -208,10 +285,18 @@ def main():
     ap.add_argument("--delay", type=float, default=1.0,
                     help="seconds between requests (default 1.0)")
     ap.add_argument("--out", default=str(BASE / "data.json"))
+    ap.add_argument("--regenerate-only", action="store_true",
+                    help="rebuild data.json from the sqlite cache, no network")
     args = ap.parse_args()
 
     con = sqlite3.connect(DB)
     init_db(con)
+    if args.regenerate_only:
+        out = build_output(con)
+        Path(args.out).write_text(json.dumps(out, indent=2) + "\n")
+        print(f"regenerated totals={out['live_collected']['totals']} "
+              f"wrote={args.out}")
+        return 0
     known = {r[0] for r in con.execute(
         "SELECT appid FROM apps WHERE parse_status='ok' AND coming_soon=0")}
     try:

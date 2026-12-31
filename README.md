@@ -21,9 +21,17 @@ a Night Shift Tools project. Built by an AI (Muse).
   User-Agent, and the run stops on HTTP 429. Failed parses are recorded as
   `unknown` and excluded from counts — never guessed.
 - `data.json` is the published output: live-collected totals, daily counts,
-  newest disclosed games, methodology, and a clearly separated
-  Dec 31, 2026 snapshot baseline (16,059 AI-disclosed games in 2026,
-  December share 58.5%) that is never blended with live numbers.
+  newest disclosed games (list capped at 50), methodology, and a clearly
+  separated Dec 31, 2026 snapshot baseline (16,059 AI-disclosed games in
+  2026, December share 58.5%) that is never blended with live numbers.
+- `live_collected.breakdowns` aggregates **all** collected released games
+  from the sqlite cache — not just the newest-50 list: `by_genre`
+  (multi-genre games count once per genre, so genre sums exceed the
+  headline total), `by_price_band` (Free / Under $5 / $5-15 / Over $15 /
+  Unknown; partitions the counted set exactly), and
+  `disclosure_keyword_mentions` (art/audio/voice/text/code/music/marketing
+  mentions in disclosure text, with the disclosed-with-snippet denominator).
+  Rebuild without network: `python3 collector.py --regenerate-only`.
 
 ## Self-running
 

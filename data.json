@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:30:46.329884+00:00",
+  "generated_at": "2026-12-31T22:01:12.597271+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -28,6 +28,159 @@
         "share_pct": 80.0
       }
     ],
+    "breakdowns": {
+      "basis": "All live-collected released games in the counted set; genre rows multi-count multi-genre games, so genre checked sums exceed the headline total. Price bands partition the counted set exactly.",
+      "by_genre": [
+        {
+          "genre": "Indie",
+          "checked": 82,
+          "disclosed": 60,
+          "share_pct": 73.2
+        },
+        {
+          "genre": "Casual",
+          "checked": 58,
+          "disclosed": 41,
+          "share_pct": 70.7
+        },
+        {
+          "genre": "Simulation",
+          "checked": 44,
+          "disclosed": 35,
+          "share_pct": 79.5
+        },
+        {
+          "genre": "Action",
+          "checked": 35,
+          "disclosed": 22,
+          "share_pct": 62.9
+        },
+        {
+          "genre": "Strategy",
+          "checked": 34,
+          "disclosed": 24,
+          "share_pct": 70.6
+        },
+        {
+          "genre": "Early Access",
+          "checked": 25,
+          "disclosed": 20,
+          "share_pct": 80.0
+        },
+        {
+          "genre": "Adventure",
+          "checked": 23,
+          "disclosed": 17,
+          "share_pct": 73.9
+        },
+        {
+          "genre": "RPG",
+          "checked": 19,
+          "disclosed": 14,
+          "share_pct": 73.7
+        },
+        {
+          "genre": "Free To Play",
+          "checked": 17,
+          "disclosed": 12,
+          "share_pct": 70.6
+        },
+        {
+          "genre": "Sports",
+          "checked": 7,
+          "disclosed": 5,
+          "share_pct": 71.4
+        },
+        {
+          "genre": "Utilities",
+          "checked": 3,
+          "disclosed": 3,
+          "share_pct": 100.0
+        },
+        {
+          "genre": "Massively Multiplayer",
+          "checked": 2,
+          "disclosed": 0,
+          "share_pct": 0.0
+        },
+        {
+          "genre": "Animation & Modeling",
+          "checked": 1,
+          "disclosed": 1,
+          "share_pct": 100.0
+        },
+        {
+          "genre": "Audio Production",
+          "checked": 1,
+          "disclosed": 1,
+          "share_pct": 100.0
+        },
+        {
+          "genre": "Design & Illustration",
+          "checked": 1,
+          "disclosed": 1,
+          "share_pct": 100.0
+        },
+        {
+          "genre": "Software Training",
+          "checked": 1,
+          "disclosed": 1,
+          "share_pct": 100.0
+        },
+        {
+          "genre": "Video Production",
+          "checked": 1,
+          "disclosed": 1,
+          "share_pct": 100.0
+        }
+      ],
+      "by_price_band": [
+        {
+          "band": "Free",
+          "checked": 18,
+          "disclosed": 12,
+          "share_pct": 66.7
+        },
+        {
+          "band": "Under $5",
+          "checked": 51,
+          "disclosed": 34,
+          "share_pct": 66.7
+        },
+        {
+          "band": "$5-15",
+          "checked": 48,
+          "disclosed": 39,
+          "share_pct": 81.2
+        },
+        {
+          "band": "Over $15",
+          "checked": 2,
+          "disclosed": 1,
+          "share_pct": 50.0
+        },
+        {
+          "band": "Unknown",
+          "checked": 0,
+          "disclosed": 0,
+          "share_pct": null
+        }
+      ],
+      "disclosure_keyword_mentions": {
+        "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
+        "disclosed_total": 86,
+        "disclosed_with_snippet": 86,
+        "mentions": {
+          "art": 61,
+          "audio": 27,
+          "voice": 12,
+          "text": 22,
+          "code": 22,
+          "music": 24,
+          "marketing": 19
+        }
+      }
+    },
     "newest_disclosed": [
       {
         "appid": 5846630,

@@ -37,3 +37,11 @@ Requirements:
    methodology (add: disclosure detected from each store page's
    AI Generated Content Disclosure section; self-reported; unknown
    parses excluded), and footer.
+8. Breakdowns come from live_collected.breakdowns, computed over ALL
+   collected released games — do not compute them from the newest-50
+   list and do not label them "among newest 50": by_genre (genre,
+   checked, disclosed, share_pct; note multi-genre games count once per
+   genre), by_price_band (band, checked, disclosed, share_pct), and
+   disclosure_keyword_mentions (mentions per theme with
+   disclosed_with_snippet as the denominator). Label them "among all
+   live-collected released games".
