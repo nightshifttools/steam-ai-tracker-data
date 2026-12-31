@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:53:36.495449+00:00",
+  "generated_at": "2026-12-31T23:05:49.370090+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,10 +9,10 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 125,
-      "ai_disclosed": 90,
-      "disclosed_share_pct": 72.0,
-      "unknown_or_unreleased": 85
+      "checked_released_games": 587,
+      "ai_disclosed": 395,
+      "disclosed_share_pct": 67.3,
+      "unknown_or_unreleased": 416
     },
     "daily": [
       {
@@ -29,9 +29,21 @@
       },
       {
         "date": "2026-12-30",
-        "checked": 5,
-        "disclosed": 4,
-        "share_pct": 80.0
+        "checked": 149,
+        "disclosed": 96,
+        "share_pct": 64.4
+      },
+      {
+        "date": "2026-12-29",
+        "checked": 155,
+        "disclosed": 105,
+        "share_pct": 67.7
+      },
+      {
+        "date": "2026-12-28",
+        "checked": 163,
+        "disclosed": 108,
+        "share_pct": 66.3
       }
     ],
     "breakdowns": {
@@ -39,102 +51,126 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 86,
-          "disclosed": 63,
-          "share_pct": 73.3
+          "checked": 444,
+          "disclosed": 300,
+          "share_pct": 67.6
         },
         {
           "genre": "Casual",
-          "checked": 61,
-          "disclosed": 43,
-          "share_pct": 70.5
+          "checked": 307,
+          "disclosed": 206,
+          "share_pct": 67.1
         },
         {
           "genre": "Simulation",
-          "checked": 45,
-          "disclosed": 36,
-          "share_pct": 80.0
+          "checked": 183,
+          "disclosed": 135,
+          "share_pct": 73.8
         },
         {
           "genre": "Action",
-          "checked": 37,
-          "disclosed": 24,
-          "share_pct": 64.9
+          "checked": 165,
+          "disclosed": 110,
+          "share_pct": 66.7
         },
         {
           "genre": "Strategy",
-          "checked": 34,
-          "disclosed": 24,
-          "share_pct": 70.6
-        },
-        {
-          "genre": "Early Access",
-          "checked": 27,
-          "disclosed": 22,
-          "share_pct": 81.5
+          "checked": 150,
+          "disclosed": 104,
+          "share_pct": 69.3
         },
         {
           "genre": "Adventure",
-          "checked": 25,
-          "disclosed": 19,
-          "share_pct": 76.0
+          "checked": 124,
+          "disclosed": 85,
+          "share_pct": 68.5
+        },
+        {
+          "genre": "Early Access",
+          "checked": 96,
+          "disclosed": 66,
+          "share_pct": 68.8
         },
         {
           "genre": "RPG",
-          "checked": 21,
-          "disclosed": 15,
-          "share_pct": 71.4
+          "checked": 87,
+          "disclosed": 60,
+          "share_pct": 69.0
         },
         {
           "genre": "Free To Play",
-          "checked": 18,
-          "disclosed": 13,
-          "share_pct": 72.2
+          "checked": 70,
+          "disclosed": 46,
+          "share_pct": 65.7
         },
         {
           "genre": "Sports",
-          "checked": 7,
-          "disclosed": 5,
-          "share_pct": 71.4
-        },
-        {
-          "genre": "Utilities",
-          "checked": 4,
-          "disclosed": 3,
-          "share_pct": 75.0
+          "checked": 19,
+          "disclosed": 14,
+          "share_pct": 73.7
         },
         {
           "genre": "Massively Multiplayer",
-          "checked": 2,
-          "disclosed": 0,
-          "share_pct": 0.0
+          "checked": 15,
+          "disclosed": 9,
+          "share_pct": 60.0
         },
         {
-          "genre": "Animation & Modeling",
-          "checked": 1,
+          "genre": "Utilities",
+          "checked": 11,
+          "disclosed": 7,
+          "share_pct": 63.6
+        },
+        {
+          "genre": "Racing",
+          "checked": 10,
+          "disclosed": 5,
+          "share_pct": 50.0
+        },
+        {
+          "genre": "Game Development",
+          "checked": 4,
           "disclosed": 1,
-          "share_pct": 100.0
+          "share_pct": 25.0
         },
         {
           "genre": "Audio Production",
-          "checked": 1,
-          "disclosed": 1,
+          "checked": 3,
+          "disclosed": 3,
           "share_pct": 100.0
         },
         {
           "genre": "Design & Illustration",
-          "checked": 1,
-          "disclosed": 1,
-          "share_pct": 100.0
+          "checked": 3,
+          "disclosed": 2,
+          "share_pct": 66.7
         },
         {
-          "genre": "Software Training",
-          "checked": 1,
-          "disclosed": 1,
+          "genre": "Animation & Modeling",
+          "checked": 2,
+          "disclosed": 2,
           "share_pct": 100.0
         },
         {
           "genre": "Video Production",
+          "checked": 2,
+          "disclosed": 1,
+          "share_pct": 50.0
+        },
+        {
+          "genre": "Education",
+          "checked": 1,
+          "disclosed": 1,
+          "share_pct": 100.0
+        },
+        {
+          "genre": "Photo Editing",
+          "checked": 1,
+          "disclosed": 0,
+          "share_pct": 0.0
+        },
+        {
+          "genre": "Software Training",
           "checked": 1,
           "disclosed": 1,
           "share_pct": 100.0
@@ -143,27 +179,27 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 19,
-          "disclosed": 13,
-          "share_pct": 68.4
+          "checked": 71,
+          "disclosed": 46,
+          "share_pct": 64.8
         },
         {
           "band": "Under $5",
-          "checked": 53,
-          "disclosed": 35,
-          "share_pct": 66.0
+          "checked": 274,
+          "disclosed": 184,
+          "share_pct": 67.2
         },
         {
           "band": "$5-15",
-          "checked": 51,
-          "disclosed": 41,
-          "share_pct": 80.4
+          "checked": 221,
+          "disclosed": 151,
+          "share_pct": 68.3
         },
         {
           "band": "Over $15",
-          "checked": 2,
-          "disclosed": 1,
-          "share_pct": 50.0
+          "checked": 21,
+          "disclosed": 14,
+          "share_pct": 66.7
         },
         {
           "band": "Unknown",
@@ -174,16 +210,16 @@
       ],
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 90,
-        "disclosed_with_snippet": 90,
+        "disclosed_total": 395,
+        "disclosed_with_snippet": 395,
         "mentions": {
-          "art": 65,
-          "audio": 29,
-          "voice": 12,
-          "text": 23,
-          "code": 23,
-          "music": 25,
-          "marketing": 19
+          "art": 296,
+          "audio": 127,
+          "voice": 42,
+          "text": 134,
+          "code": 108,
+          "music": 123,
+          "marketing": 91
         }
       }
     },
