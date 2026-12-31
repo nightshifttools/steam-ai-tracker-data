@@ -52,8 +52,9 @@ Raw data URL:
 ## Honest limits
 
 - Disclosure is self-reported: this counts **disclosed** AI, not all AI.
-- Live collection starts Dec 31, 2026. Earlier history is the labeled
-  snapshot baseline, not backfilled counts.
+- Live collection starts Dec 31, 2026, with a full-2026 backfill running
+  in monthly chunks (below). Until a month lands, its history is the
+  labeled snapshot baseline, not backfilled counts.
 - Coming-soon apps are rechecked on later runs and only counted once they
   have a real release date. Demos/DLC are excluded from headline totals.
 
@@ -62,3 +63,33 @@ Raw data URL:
 ```sh
 python3 collector.py --limit 200 --delay 1.0
 ```
+
+## 2026 backfill
+
+Approved Dec 31, 2026: backfill all of 2026, December first, back to
+January. `.github/workflows/backfill.yml` runs one month chunk nightly
+(about 1:23 a.m. MST) on GitHub Actions, sharing a concurrency group with
+the hourly collector so they never push at once. Progress lives in
+`backfill-progress.json` (`next_month`, `next_offset`, `completed`); a
+rate-limited or timed-out chunk resumes from `next_offset` the next night.
+
+Collector window mode:
+
+```sh
+python3 collector.py --since 2026-12-01 --until 2026-12-31 \
+    --limit 9000 --delay 1.0 --start-offset 0 \
+    --state-out /tmp/backfill-state.json
+```
+
+It pages Steam search newest-first from the offset, checks unknown apps as
+encountered (cache dedupe), and stops after two consecutive pages older
+than `--since`. State JSON reports `next_offset` and `complete`.
+
+Estimate: a month is roughly 5,000-7,000 apps in the scan window; two
+requests per uncached app at >=1s spacing is about 3-4 hours, inside the
+6-hour Actions limit. One month per night finishes 2026 in about 12
+nights. Completion shows up as daily rows filling `data.json` month by
+month, which the site's Daily/Monthly/Yearly toggles render directly.
+
+Status: December 2026 dispatched first; see `backfill-progress.json` for
+the live chunk order (2026-12 -> 2026-01) and completed months.

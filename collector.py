@@ -20,10 +20,13 @@ recorded as parse_status='unknown' (never guessed as disclosed/not).
 
 Usage: python3 collector.py [--limit 200] [--delay 1.0] [--out data.json]
        python3 collector.py --regenerate-only   (rebuild data.json from cache)
+       python3 collector.py --since 2026-12-01 --until 2026-12-31 \
+           --limit 9000 --start-offset 0 --state-out backfill-state.json
+           (backfill a release-date window; resumable via next_offset)
 """
 import argparse, html as htmlmod, json, re, sqlite3, sys, time
 import urllib.error, urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 UA = "NightShiftTools-SteamAITracker/1.0 (+https://nightshifttools.github.io/)"
@@ -54,21 +57,33 @@ def fetch(url, delay):
         raise
 
 
-def newest_appids(limit, delay):
+def search_page(start, count, delay):
+    url = ("https://store.steampowered.com/search/results/?query"
+           f"&start={start}&count={count}&sort_by=Released_DESC"
+           "&json=1&cc=US&l=english")
+    return json.loads(fetch(url, delay)).get("items", [])
+
+
+def page_appids(items):
+    out = []
+    for it in items:
+        m = re.search(r"/apps/(\d+)/", it.get("logo", ""))
+        if m and int(m.group(1)) not in out:
+            out.append(int(m.group(1)))
+    return out
+
+
+def newest_appids(limit, delay, start_offset=0):
     """Paginate search results sorted by release date, newest first."""
-    seen, start = [], 0
+    seen, start = [], start_offset
     while len(seen) < limit:
         count = min(50, limit - len(seen))
-        url = ("https://store.steampowered.com/search/results/?query"
-               f"&start={start}&count={count}&sort_by=Released_DESC"
-               "&json=1&cc=US&l=english")
-        items = json.loads(fetch(url, delay)).get("items", [])
+        items = search_page(start, count, delay)
         if not items:
             break
-        for it in items:
-            m = re.search(r"/apps/(\d+)/", it.get("logo", ""))
-            if m and int(m.group(1)) not in seen:
-                seen.append(int(m.group(1)))
+        for appid in page_appids(items):
+            if appid not in seen:
+                seen.append(appid)
         start += len(items)
     return seen[:limit]
 
@@ -278,18 +293,138 @@ def build_output(con):
     }
 
 
+
+def check_and_save(con, appid, delay):
+    """Check one app and cache it. Returns saved row; raises RateLimited."""
+    try:
+        row = check_app(appid, delay)
+    except RateLimited:
+        raise
+    except Exception as e:  # network/parse failure -> unknown, never guessed
+        row = {"appid": appid, "parse_status": "unknown", "error": str(e)[:200]}
+    row.setdefault("name", ""); row.setdefault("type", "")
+    row.setdefault("release_date", None); row.setdefault("release_raw", "")
+    row.setdefault("coming_soon", 0); row.setdefault("price_usd", None)
+    row.setdefault("genres", []); row.setdefault("ai_disclosed", None)
+    row.setdefault("disclosure_snippet", ""); row.setdefault("error", "")
+    row["genres"] = json.dumps(row["genres"])
+    row["ai_disclosed"] = None if row["ai_disclosed"] is None \
+        else int(row["ai_disclosed"])
+    row["coming_soon"] = int(row["coming_soon"])
+    row["checked_at"] = datetime.now(timezone.utc).isoformat()
+    save(con, row)
+    return row
+
+
+def parse_iso_date(value, flag):
+    try:
+        return date.fromisoformat(value)
+    except ValueError:
+        raise SystemExit(f"{flag} must be YYYY-MM-DD, got {value!r}")
+
+
+def run_window(con, args, since, until):
+    """Backfill scan: page newest-first from start_offset, checking unknown
+    apps as encountered (cache dedupe), until the scan limit is hit or two
+    consecutive pages contain only dated apps older than --since. Apps
+    outside the window are still cached; they are useful and dedupe future
+    runs. Returns state dict with next_offset for resume."""
+    known = {r[0]: r[1] for r in con.execute(
+        "SELECT appid, release_date FROM apps "
+        "WHERE parse_status='ok' AND coming_soon=0")}
+    offset = args.start_offset
+    scanned = checked = disclosed = unknown = in_window = 0
+    old_pages = 0
+    reached_since = False
+    rate_limited = False
+    seen = set()
+    while scanned < args.limit:
+        count = min(50, args.limit - scanned)
+        try:
+            items = search_page(offset, count, args.delay)
+        except RateLimited:
+            print("429 on search; stopping, cache kept.", file=sys.stderr)
+            rate_limited = True
+            break
+        if not items:
+            reached_since = True
+            break
+        page_dates = []
+        for appid in page_appids(items):
+            if appid in seen:
+                continue
+            seen.add(appid)
+            scanned += 1
+            if appid in known:
+                rel = known[appid]
+            else:
+                try:
+                    row = check_and_save(con, appid, args.delay)
+                except RateLimited:
+                    print("429 hit; stopping run early, cache kept.",
+                          file=sys.stderr)
+                    rate_limited = True
+                    break
+                rel = row["release_date"]
+                if rel:
+                    known[appid] = rel
+                checked += 1
+                disclosed += 1 if row["ai_disclosed"] else 0
+                unknown += 1 if row["parse_status"] != "ok" else 0
+            if rel:
+                page_dates.append(rel)
+                if since.isoformat() <= rel <= until.isoformat():
+                    in_window += 1
+        offset += len(items)
+        if rate_limited:
+            break
+        # Sorted newest-first: once whole pages are older than the window
+        # start, the window is covered. Two pages guard against date noise.
+        if page_dates and max(page_dates) < since.isoformat():
+            old_pages += 1
+            if old_pages >= 2:
+                reached_since = True
+                break
+        else:
+            old_pages = 0
+    return {
+        "since": since.isoformat(), "until": until.isoformat(),
+        "start_offset": args.start_offset, "next_offset": offset,
+        "scanned": scanned, "checked": checked, "disclosed": disclosed,
+        "unknown": unknown, "in_window": in_window,
+        "reached_since": reached_since, "rate_limited": rate_limited,
+        "complete": reached_since and not rate_limited,
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=200,
-                    help="newest releases to scan per run (default 200)")
+                    help="releases to scan per run (default 200; backfill "
+                         "chunks pass a larger limit)")
     ap.add_argument("--delay", type=float, default=1.0,
                     help="seconds between requests (default 1.0)")
     ap.add_argument("--out", default=str(BASE / "data.json"))
+    ap.add_argument("--db", default=str(DB), help="sqlite cache path")
+    ap.add_argument("--since", help="backfill window start YYYY-MM-DD")
+    ap.add_argument("--until", help="backfill window end YYYY-MM-DD")
+    ap.add_argument("--start-offset", type=int, default=0,
+                    help="search pagination offset to resume from")
+    ap.add_argument("--state-out",
+                    help="write run state JSON (next_offset, complete, ...)")
     ap.add_argument("--regenerate-only", action="store_true",
                     help="rebuild data.json from the sqlite cache, no network")
     args = ap.parse_args()
+    if bool(args.since) != bool(args.until):
+        ap.error("--since and --until must be given together")
+    since = until = None
+    if args.since:
+        since = parse_iso_date(args.since, "--since")
+        until = parse_iso_date(args.until, "--until")
+        if since > until:
+            ap.error("--since must be on or before --until")
 
-    con = sqlite3.connect(DB)
+    con = sqlite3.connect(args.db)
     init_db(con)
     if args.regenerate_only:
         out = build_output(con)
@@ -297,44 +432,55 @@ def main():
         print(f"regenerated totals={out['live_collected']['totals']} "
               f"wrote={args.out}")
         return 0
+
+    if since:
+        state = run_window(con, args, since, until)
+        print(f"window={state['since']}..{state['until']} "
+              f"scanned={state['scanned']} checked={state['checked']} "
+              f"in_window={state['in_window']} "
+              f"next_offset={state['next_offset']} "
+              f"complete={state['complete']}")
+        if args.state_out:
+            Path(args.state_out).write_text(json.dumps(state, indent=2) + "\n")
+        out = build_output(con)
+        Path(args.out).write_text(json.dumps(out, indent=2) + "\n")
+        print(f"totals={out['live_collected']['totals']} wrote={args.out}")
+        return 2 if state["rate_limited"] else 0
+
     known = {r[0] for r in con.execute(
         "SELECT appid FROM apps WHERE parse_status='ok' AND coming_soon=0")}
     try:
-        appids = newest_appids(args.limit, args.delay)
+        appids = newest_appids(args.limit, args.delay, args.start_offset)
     except RateLimited:
         print("429 on search; backing off, nothing collected.", file=sys.stderr)
         return 2
     todo = [a for a in appids if a not in known]
     print(f"scan={len(appids)} already_known={len(appids)-len(todo)} to_check={len(todo)}")
     checked = disclosed = unknown = 0
+    rate_limited = False
     for appid in todo:
         try:
-            row = check_app(appid, args.delay)
+            row = check_and_save(con, appid, args.delay)
         except RateLimited:
             print("429 hit; stopping run early, cache kept.", file=sys.stderr)
+            rate_limited = True
             break
-        except Exception as e:  # network/parse failure -> unknown, never guessed
-            row = {"appid": appid, "parse_status": "unknown", "error": str(e)[:200]}
-        row.setdefault("name", ""); row.setdefault("type", "")
-        row.setdefault("release_date", None); row.setdefault("release_raw", "")
-        row.setdefault("coming_soon", 0); row.setdefault("price_usd", None)
-        row.setdefault("genres", []); row.setdefault("ai_disclosed", None)
-        row.setdefault("disclosure_snippet", ""); row.setdefault("error", "")
-        row["genres"] = json.dumps(row["genres"])
-        row["ai_disclosed"] = None if row["ai_disclosed"] is None \
-            else int(row["ai_disclosed"])
-        row["coming_soon"] = int(row["coming_soon"])
-        row["checked_at"] = datetime.now(timezone.utc).isoformat()
-        save(con, row)
         checked += 1
         disclosed += 1 if row["ai_disclosed"] else 0
         unknown += 1 if row["parse_status"] != "ok" else 0
+    if args.state_out:
+        Path(args.state_out).write_text(json.dumps({
+            "start_offset": args.start_offset,
+            "next_offset": args.start_offset + len(appids),
+            "scanned": len(appids), "checked": checked,
+            "rate_limited": rate_limited, "complete": not rate_limited,
+        }, indent=2) + "\n")
     out = build_output(con)
     Path(args.out).write_text(json.dumps(out, indent=2) + "\n")
     t = out["live_collected"]["totals"]
     print(f"run_checked={checked} run_disclosed={disclosed} run_unknown={unknown}")
     print(f"totals={t} wrote={args.out}")
-    return 0
+    return 2 if rate_limited else 0
 
 
 if __name__ == "__main__":

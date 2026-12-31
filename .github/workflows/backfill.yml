@@ -1,0 +1,122 @@
+name: Backfill Steam AI disclosure data (2026)
+
+on:
+  schedule:
+    # Nightly chunk, about 1:23 a.m. MST. Progress lives in
+    # backfill-progress.json: December 2026 first, back to January.
+    - cron: "23 8 * * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Month to backfill, YYYY-MM (blank = next in progress file)"
+        required: false
+        type: string
+      start_offset:
+        description: "Search offset to resume from (blank = progress file)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+# Shared with the hourly collect workflow so the two never push at once.
+concurrency:
+  group: steam-tracker-data
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    # One month chunk: roughly 5,000-7,000 apps, two requests per uncached
+    # app at >=1s spacing, about 3-4 hours. Inside the 6h Actions limit.
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Resolve month window
+        id: window
+        env:
+          INPUT_MONTH: ${{ inputs.month }}
+          INPUT_OFFSET: ${{ inputs.start_offset }}
+        run: |
+          python3 - <<'PY'
+          import calendar, json, os
+          progress = json.load(open("backfill-progress.json"))
+          month = os.environ.get("INPUT_MONTH") or progress.get("next_month")
+          if not month:
+              print("2026 backfill complete; nothing to do.")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("done=true\n")
+              raise SystemExit
+          year, mon = map(int, month.split("-"))
+          last = calendar.monthrange(year, mon)[1]
+          offset = os.environ.get("INPUT_OFFSET")
+          if offset in (None, ""):
+              offset = progress.get("next_offset", 0) \
+                  if progress.get("next_month") == month else 0
+          out = open(os.environ["GITHUB_OUTPUT"], "a")
+          out.write("done=false\n")
+          out.write(f"month={month}\n")
+          out.write(f"since={month}-01\n")
+          out.write(f"until={month}-{last:02d}\n")
+          out.write(f"offset={offset}\n")
+          print(f"Backfilling {month} from offset {offset}")
+          PY
+
+      - name: Run collector for month window
+        if: steps.window.outputs.done != 'true'
+        run: |
+          set +e
+          python3 collector.py \
+            --since "${{ steps.window.outputs.since }}" \
+            --until "${{ steps.window.outputs.until }}" \
+            --limit 9000 --delay 1.0 \
+            --start-offset "${{ steps.window.outputs.offset }}" \
+            --state-out /tmp/backfill-state.json
+          code=$?
+          set -e
+          cat /tmp/backfill-state.json
+          # Exit 2 = rate limited: progress is still saved below and the
+          # next nightly run resumes from next_offset.
+          if [ "$code" != "0" ] && [ "$code" != "2" ]; then exit "$code"; fi
+
+      - name: Update progress and commit
+        if: steps.window.outputs.done != 'true'
+        env:
+          MONTH: ${{ steps.window.outputs.month }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          state = json.load(open("/tmp/backfill-state.json"))
+          progress = json.load(open("backfill-progress.json"))
+          month = os.environ["MONTH"]
+          if state["complete"]:
+              if month not in progress["completed"]:
+                  progress["completed"].append(month)
+              year, mon = map(int, month.split("-"))
+              progress["next_month"] = None if (year, mon) == (2026, 1) else \
+                  f"{year - (mon == 1):04d}-{12 if mon == 1 else mon - 1:02d}"
+              progress["next_offset"] = 0
+          else:
+              progress["next_month"] = month
+              progress["next_offset"] = state["next_offset"]
+          json.dump(progress, open("backfill-progress.json", "w"), indent=2)
+          open("backfill-progress.json", "a").write("\n")
+          print(progress)
+          PY
+          git config user.name "Night Shift Tools"
+          git config user.email "nightshifttoolsco@gmail.com"
+          git add data.json tracker.sqlite3 backfill-progress.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "Backfill Steam AI disclosure data $MONTH"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "Push attempt $attempt failed; retrying after rebase."
+            sleep 10
+          done
