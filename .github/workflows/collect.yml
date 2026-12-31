@@ -1,0 +1,44 @@
+name: Collect Steam AI disclosure data
+
+on:
+  schedule:
+    # Hourly at minute 17 (off the top-of-hour rush). GitHub may delay
+    # scheduled runs under load; first run fires at the next :17 after
+    # this file lands on the default branch.
+    - cron: "17 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Stdlib only, no pip installs. Modest volume: scan the 200 newest
+      # releases, fetch only unseen apps, >=1s between requests, stop on 429.
+      - name: Run collector
+        run: python3 collector.py --limit 200 --delay 1.0
+
+      - name: Commit updated data
+        run: |
+          git config user.name "Night Shift Tools"
+          git config user.email "nightshifttoolsco@gmail.com"
+          git add data.json tracker.sqlite3
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Update Steam AI disclosure data"
+            git push
+          fi
