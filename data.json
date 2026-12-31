@@ -1,0 +1,312 @@
+{
+  "generated_at": "2026-12-31T21:11:57.380502+00:00",
+  "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
+  "snapshot_baseline": {
+    "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
+    "ai_disclosed_games_2026": 16059,
+    "december_2026_disclosed_share_pct": 58.5,
+    "note": "Kept separate from live-collected numbers; never blended."
+  },
+  "live_collected": {
+    "totals": {
+      "checked_released_games": 37,
+      "ai_disclosed": 22,
+      "disclosed_share_pct": 59.5,
+      "unknown_or_unreleased": 23
+    },
+    "daily": [
+      {
+        "date": "2026-12-31",
+        "checked": 37,
+        "disclosed": 22,
+        "share_pct": 59.5
+      }
+    ],
+    "newest_disclosed": [
+      {
+        "appid": 5846630,
+        "name": "Bomber",
+        "release_date": "2026-12-31",
+        "price_usd": 5.09,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Some artwork used on the store page and in the game's menus (key art, capsule images, title and loading screen illustrations) and the background music were created with the help of generative AI tools, then selected and edited by the developer. All gameplay, levels and graffiti systems were designed by the developer. No AI content is generated while you play.",
+        "steam_url": "https://store.steampowered.com/app/5846630/"
+      },
+      {
+        "appid": 5843120,
+        "name": "Cakebaker",
+        "release_date": "2026-12-31",
+        "price_usd": 5.99,
+        "genres": [
+          "Casual",
+          "Simulation"
+        ],
+        "disclosure_snippet": "It's all AI and it's all cake.",
+        "steam_url": "https://store.steampowered.com/app/5843120/"
+      },
+      {
+        "appid": 5820640,
+        "name": "Slot Lords: Tower Defense",
+        "release_date": "2026-12-31",
+        "price_usd": 2.33,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Strategy"
+        ],
+        "disclosure_snippet": "Visual and some models created by ai",
+        "steam_url": "https://store.steampowered.com/app/5820640/"
+      },
+      {
+        "appid": 5819900,
+        "name": "CURSED REELS",
+        "release_date": "2026-12-31",
+        "price_usd": 3.11,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Strategy"
+        ],
+        "disclosure_snippet": "background and visuals created by ai.",
+        "steam_url": "https://store.steampowered.com/app/5819900/"
+      },
+      {
+        "appid": 5819260,
+        "name": "Pluck Off",
+        "release_date": "2026-12-31",
+        "price_usd": 3.11,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Backgrounds and models created by AI.",
+        "steam_url": "https://store.steampowered.com/app/5819260/"
+      },
+      {
+        "appid": 5807810,
+        "name": "Pabilo the Candle",
+        "release_date": "2026-12-31",
+        "price_usd": 5.99,
+        "genres": [
+          "Adventure"
+        ],
+        "disclosure_snippet": "AI Workflow.",
+        "steam_url": "https://store.steampowered.com/app/5807810/"
+      },
+      {
+        "appid": 5780030,
+        "name": "Pocket Colony",
+        "release_date": "2026-12-31",
+        "price_usd": 6.99,
+        "genres": [
+          "Simulation"
+        ],
+        "disclosure_snippet": "The music and some marketing assets for Pocket Colony was created with the help of generative AI tools. All other art, sound, and design in the game were made by the developer.",
+        "steam_url": "https://store.steampowered.com/app/5780030/"
+      },
+      {
+        "appid": 5702340,
+        "name": "Golf-Jitsu 3D",
+        "release_date": "2026-12-31",
+        "price_usd": 9.99,
+        "genres": [
+          "Action",
+          "Sports"
+        ],
+        "disclosure_snippet": "Much of the artwork, and character voices, music and sound effects, were created with generative AI tools during production and edited for the game. The translations into languages other than English were also made with AI. AI tools also helped write the game's code. All of this was prepared in advance. Nothing is generated while you play.",
+        "steam_url": "https://store.steampowered.com/app/5702340/"
+      },
+      {
+        "appid": 5654630,
+        "name": "Endless Deep",
+        "release_date": "2026-12-31",
+        "price_usd": 5.59,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "AI Generated Content Disclosure The developers of Endless Deep provide the following disclosure regarding the use of AI tools in the creation of this game. All AI-assisted content is pre-generated; the game does not generate any AI content live during gameplay. Music: The in-game music was produced using Suno, an AI music-generation tool. Art: Some visual assets were created with the assistance of AI image-generation tools. Code: AI assistants were used to help brainstorm implementation ideas an",
+        "steam_url": "https://store.steampowered.com/app/5654630/"
+      },
+      {
+        "appid": 5585440,
+        "name": "Glibber Cup",
+        "release_date": "2026-12-31",
+        "price_usd": 1.59,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Sports"
+        ],
+        "disclosure_snippet": "The announcer voice lines in all 12 languages were created with AI text-to-speech, and the background music was made with an AI music generator. No content is generated by AI during gameplay.",
+        "steam_url": "https://store.steampowered.com/app/5585440/"
+      },
+      {
+        "appid": 5558340,
+        "name": "Fallow Age: Medieval Survival",
+        "release_date": "2026-12-31",
+        "price_usd": 4.79,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Early Access"
+        ],
+        "disclosure_snippet": "Generative AI tools were used in the development of this game",
+        "steam_url": "https://store.steampowered.com/app/5558340/"
+      },
+      {
+        "appid": 5545360,
+        "name": "Signalling: The Signaller",
+        "release_date": "2026-12-31",
+        "price_usd": 10.79,
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Strategy",
+          "Early Access"
+        ],
+        "disclosure_snippet": "Signalling: The Signaller is designed and built by our team. Its gameplay is modelled on, and inspired by, the real-life control panels and dispatching software that railway signallers and train dispatchers use every day. The railway layouts, timetables, research and simulation are our own work. AI tools were used to help with only a few simple assets: the logo and app icon were drawn as vector art with an AI assistant under our art direction, and the achievement icons and store images were crea",
+        "steam_url": "https://store.steampowered.com/app/5545360/"
+      },
+      {
+        "appid": 5111470,
+        "name": "Dubbed",
+        "release_date": "2026-12-31",
+        "price_usd": 0.0,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Free To Play"
+        ],
+        "disclosure_snippet": "We built Dubbed with the help of AI coding assistants (Claude). They helped write the game's code, its interface text, and the scripts that draw our store artwork. We reviewed, tested and edited all of it before it shipped. Parts of the text on this store page were drafted the same way. No generative AI made the films, artwork, music or sound effects you see and hear in the game. The built-in scenes come from open-licence films, credited in the game. Every voice in a dub is performed by a player",
+        "steam_url": "https://store.steampowered.com/app/5111470/"
+      },
+      {
+        "appid": 5025360,
+        "name": "WEAPONS FREE",
+        "release_date": "2026-12-31",
+        "price_usd": 6.79,
+        "genres": [
+          "Action"
+        ],
+        "disclosure_snippet": "I am poor so I used AI for certain voice lines, however the main character is voiced by a real person (yours truly)",
+        "steam_url": "https://store.steampowered.com/app/5025360/"
+      },
+      {
+        "appid": 5020270,
+        "name": "Digital Hunger",
+        "release_date": "2026-12-31",
+        "price_usd": 11.04,
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Some visual assets in the game (character portraits, photographs and website imagery) were created with the assistance of AI image generation tools, then curated and edited by the developer. Portions of the game's code were written with AI coding assistance. All narrative, game design, voice acting and story content were created by humans. The game does not generate any content at runtime using AI.",
+        "steam_url": "https://store.steampowered.com/app/5020270/"
+      },
+      {
+        "appid": 4946930,
+        "name": "Fast Charging Tycoon",
+        "release_date": "2026-12-31",
+        "price_usd": 14.99,
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "disclosure_snippet": "AI was used to help develop parts of the game such as code, formulas, and concepts. Game origination, development, assets, and management was solely led by human solo developer. There is no use of AI during any active play of this game.",
+        "steam_url": "https://store.steampowered.com/app/4946930/"
+      },
+      {
+        "appid": 4733470,
+        "name": "Infinite Loop",
+        "release_date": "2026-12-31",
+        "price_usd": 4.24,
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie",
+          "Strategy"
+        ],
+        "disclosure_snippet": "During development, generative AI was used to help write and optimize some of the game\u2019s code, generate and process some sound effects, and translate and localize in-game text and interface copy. All in-game visual assets, including characters, environments, items, UI, icons, and animations, were created programmatically. Generative AI was not used to create any visual assets. The developer reviewed all AI-assisted content and made any necessary revisions and tests before release. All such conte",
+        "steam_url": "https://store.steampowered.com/app/4733470/"
+      },
+      {
+        "appid": 4713320,
+        "name": "Karnage: The Legend Grows",
+        "release_date": "2026-12-31",
+        "price_usd": 3.99,
+        "genres": [
+          "Action",
+          "Indie",
+          "RPG"
+        ],
+        "disclosure_snippet": "A few visual assets are hand-drawn but most of the assets were created by either Perchance or ChatGPT and then heavily cleaned/edited in photoshop by myself to fit into the game. Music was created by Suno and edited in Audacity. Coding was done from scratch, no AI used in that at all.",
+        "steam_url": "https://store.steampowered.com/app/4713320/"
+      },
+      {
+        "appid": 4704630,
+        "name": "Beer Baron: The Brewery Tycoon",
+        "release_date": "2026-12-31",
+        "price_usd": 10.39,
+        "genres": [
+          "Simulation"
+        ],
+        "disclosure_snippet": "This game uses generative AI in the following areas: Background images: All static background images in menus and game screens (e.g. brewery interiors, fields, the market, and taverns) were created using generative AI. All images were carefully selected and edited by the developer to match the \u201cSoft Cinematic\u201d style of the 19th-century setting (Belle \u00c9poque). Music, sound effects, and ambient audio: All music, sound effects, and environmental audio were created using generative AI. The audio con",
+        "steam_url": "https://store.steampowered.com/app/4704630/"
+      },
+      {
+        "appid": 4132690,
+        "name": "HiPet!",
+        "release_date": "2026-12-31",
+        "price_usd": 4.24,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Generative AI tools were used to assist with translating the game and the store page into other languages, and with editing the store page and announcement text.",
+        "steam_url": "https://store.steampowered.com/app/4132690/"
+      },
+      {
+        "appid": 3853440,
+        "name": "Astra: Your Virtual Assistant",
+        "release_date": "2026-12-31",
+        "price_usd": 11.69,
+        "genres": [
+          "Utilities",
+          "Early Access"
+        ],
+        "disclosure_snippet": "Astra is an AI companion for your desktop. While you use her, AI generates her chat replies, her synthesized voice and the pictures you ask her to draw, in our cloud service or with a local model on your own PC. With our cloud AI, what you type and what she reads on your PC to help you is sent to the companies that run the models; Astra's Privacy Policy names them. Fixed safety rules come with every chat request, and you can report any reply or picture inside the app. AI can make mistakes. Astra",
+        "steam_url": "https://store.steampowered.com/app/3853440/"
+      },
+      {
+        "appid": 3475350,
+        "name": "Pixelchad Adventures",
+        "release_date": "2026-12-31",
+        "price_usd": 3.49,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Casual",
+          "Indie",
+          "RPG",
+          "Early Access"
+        ],
+        "disclosure_snippet": "The store page artwork and the background music of the three acts were generated with AI tools. The game was programmed with an AI coding assistant, directed by the developer; the in-game pixel art, sound effects and the rest of the music are produced by that code, and the in-game text was written with its help. Nothing is generated by AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/3475350/"
+      }
+    ]
+  }
+}
