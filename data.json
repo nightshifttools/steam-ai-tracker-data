@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:51:43.015663+00:00",
+  "generated_at": "2027-01-01T05:18:11.337670+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,23 +9,23 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 629,
-      "ai_disclosed": 423,
-      "disclosed_share_pct": 67.2,
+      "checked_released_games": 634,
+      "ai_disclosed": 428,
+      "disclosed_share_pct": 67.5,
       "unknown_or_unreleased": 438
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "checked": 1,
-        "disclosed": 1,
+        "checked": 2,
+        "disclosed": 2,
         "share_pct": 100.0
       },
       {
         "date": "2026-12-31",
-        "checked": 161,
-        "disclosed": 113,
-        "share_pct": 70.2
+        "checked": 165,
+        "disclosed": 117,
+        "share_pct": 70.9
       },
       {
         "date": "2026-12-30",
@@ -51,27 +51,27 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 475,
-          "disclosed": 320,
-          "share_pct": 67.4
+          "checked": 478,
+          "disclosed": 323,
+          "share_pct": 67.6
         },
         {
           "genre": "Casual",
-          "checked": 328,
-          "disclosed": 220,
-          "share_pct": 67.1
+          "checked": 332,
+          "disclosed": 224,
+          "share_pct": 67.5
         },
         {
           "genre": "Simulation",
-          "checked": 197,
-          "disclosed": 145,
-          "share_pct": 73.6
+          "checked": 198,
+          "disclosed": 146,
+          "share_pct": 73.7
         },
         {
           "genre": "Action",
-          "checked": 176,
-          "disclosed": 119,
-          "share_pct": 67.6
+          "checked": 180,
+          "disclosed": 123,
+          "share_pct": 68.3
         },
         {
           "genre": "Strategy",
@@ -81,9 +81,9 @@
         },
         {
           "genre": "Adventure",
-          "checked": 138,
-          "disclosed": 94,
-          "share_pct": 68.1
+          "checked": 141,
+          "disclosed": 97,
+          "share_pct": 68.8
         },
         {
           "genre": "Early Access",
@@ -185,21 +185,21 @@
         },
         {
           "band": "Under $5",
-          "checked": 295,
-          "disclosed": 198,
-          "share_pct": 67.1
+          "checked": 297,
+          "disclosed": 200,
+          "share_pct": 67.3
         },
         {
           "band": "$5-15",
-          "checked": 237,
-          "disclosed": 162,
-          "share_pct": 68.4
+          "checked": 239,
+          "disclosed": 164,
+          "share_pct": 68.6
         },
         {
           "band": "Over $15",
-          "checked": 21,
-          "disclosed": 14,
-          "share_pct": 66.7
+          "checked": 22,
+          "disclosed": 15,
+          "share_pct": 68.2
         },
         {
           "band": "Unknown",
@@ -209,33 +209,46 @@
         }
       ],
       "median_price_paid": 4.99,
-      "free_share_pct": 12.1,
+      "free_share_pct": 12.0,
       "price_basis": {
         "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 629,
-        "paid_games": 553,
+        "counted_games": 634,
+        "paid_games": 558,
         "free_games": 76,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 423,
-        "disclosed_with_snippet": 423,
+        "disclosed_total": 428,
+        "disclosed_with_snippet": 428,
         "mentions": {
-          "art": 319,
-          "audio": 140,
-          "voice": 45,
-          "text": 145,
-          "code": 118,
-          "music": 135,
-          "marketing": 97
+          "art": 324,
+          "audio": 142,
+          "voice": 46,
+          "text": 148,
+          "code": 120,
+          "music": 137,
+          "marketing": 98
         }
       }
     },
     "newest_disclosed": [
+      {
+        "appid": 5068000,
+        "name": "Rogue Space Convoy",
+        "release_date": "2027-01-01",
+        "price_usd": 7.79,
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie"
+        ],
+        "disclosure_snippet": "This game has two soundtracks. One is human-made and one is AI-Enhanced. Players have the option of choosing between the two. AI was used for art, sound effects, and programming.",
+        "steam_url": "https://store.steampowered.com/app/5068000/"
+      },
       {
         "appid": 4816410,
         "name": "Echoes In Static",
@@ -862,18 +875,6 @@
         ],
         "disclosure_snippet": "Generative AI tools helped create and refine selected artwork, including the in-game title logo and promotional illustrations. AI tools also assisted with some localized text.",
         "steam_url": "https://store.steampowered.com/app/5662510/"
-      },
-      {
-        "appid": 5660980,
-        "name": "Ember Drift",
-        "release_date": "2026-12-31",
-        "price_usd": 4.49,
-        "genres": [
-          "Casual",
-          "Indie"
-        ],
-        "disclosure_snippet": "During development, we used generative AI tools to create source material for some 3D models (a boat, boat attachments, environment props and scrap shapes) and for sound effects and ambient loops. Our team edited and reworked this material before putting it in the game. The illustrations in the opening, loading screen, events, epilogues and skill tree were made with generative AI image tools. Some interface graphics were drawn as vector art with AI assistance. The background music was composed a",
-        "steam_url": "https://store.steampowered.com/app/5660980/"
       }
     ]
   }
