@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:03:58.533292+00:00",
+  "generated_at": "2027-01-01T16:01:07.166626+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,17 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 744,
-      "ai_disclosed": 494,
-      "disclosed_share_pct": 66.4,
+      "checked_released_games": 750,
+      "ai_disclosed": 499,
+      "disclosed_share_pct": 66.5,
       "unknown_or_unreleased": 481
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "checked": 101,
-        "disclosed": 64,
-        "share_pct": 63.4
+        "checked": 107,
+        "disclosed": 69,
+        "share_pct": 64.5
       },
       {
         "date": "2026-12-31",
@@ -51,45 +51,45 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 561,
-          "disclosed": 376,
-          "share_pct": 67.0
+          "checked": 566,
+          "disclosed": 380,
+          "share_pct": 67.1
         },
         {
           "genre": "Casual",
-          "checked": 390,
-          "disclosed": 260,
-          "share_pct": 66.7
+          "checked": 393,
+          "disclosed": 263,
+          "share_pct": 66.9
         },
         {
           "genre": "Simulation",
-          "checked": 228,
-          "disclosed": 167,
-          "share_pct": 73.2
+          "checked": 230,
+          "disclosed": 169,
+          "share_pct": 73.5
         },
         {
           "genre": "Action",
-          "checked": 211,
-          "disclosed": 141,
+          "checked": 214,
+          "disclosed": 143,
           "share_pct": 66.8
         },
         {
           "genre": "Strategy",
-          "checked": 193,
-          "disclosed": 135,
-          "share_pct": 69.9
+          "checked": 197,
+          "disclosed": 139,
+          "share_pct": 70.6
         },
         {
           "genre": "Adventure",
-          "checked": 155,
-          "disclosed": 102,
-          "share_pct": 65.8
+          "checked": 156,
+          "disclosed": 103,
+          "share_pct": 66.0
         },
         {
           "genre": "Early Access",
-          "checked": 118,
-          "disclosed": 81,
-          "share_pct": 68.6
+          "checked": 119,
+          "disclosed": 82,
+          "share_pct": 68.9
         },
         {
           "genre": "RPG",
@@ -99,15 +99,15 @@
         },
         {
           "genre": "Free To Play",
-          "checked": 87,
-          "disclosed": 54,
-          "share_pct": 62.1
+          "checked": 88,
+          "disclosed": 55,
+          "share_pct": 62.5
         },
         {
           "genre": "Sports",
-          "checked": 27,
-          "disclosed": 17,
-          "share_pct": 63.0
+          "checked": 28,
+          "disclosed": 18,
+          "share_pct": 64.3
         },
         {
           "genre": "Massively Multiplayer",
@@ -117,9 +117,9 @@
         },
         {
           "genre": "Racing",
-          "checked": 16,
-          "disclosed": 9,
-          "share_pct": 56.2
+          "checked": 17,
+          "disclosed": 10,
+          "share_pct": 58.8
         },
         {
           "genre": "Utilities",
@@ -185,20 +185,20 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 88,
-          "disclosed": 54,
-          "share_pct": 61.4
+          "checked": 89,
+          "disclosed": 55,
+          "share_pct": 61.8
         },
         {
           "band": "Under $5",
-          "checked": 351,
-          "disclosed": 233,
-          "share_pct": 66.4
+          "checked": 353,
+          "disclosed": 235,
+          "share_pct": 66.6
         },
         {
           "band": "$5-15",
-          "checked": 282,
-          "disclosed": 191,
+          "checked": 285,
+          "disclosed": 193,
           "share_pct": 67.7
         },
         {
@@ -215,29 +215,29 @@
         }
       ],
       "median_price_paid": 4.99,
-      "free_share_pct": 11.8,
+      "free_share_pct": 11.9,
       "price_basis": {
         "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 744,
-        "paid_games": 656,
-        "free_games": 88,
+        "counted_games": 750,
+        "paid_games": 661,
+        "free_games": 89,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 494,
-        "disclosed_with_snippet": 494,
+        "disclosed_total": 499,
+        "disclosed_with_snippet": 499,
         "mentions": {
-          "art": 380,
-          "audio": 163,
+          "art": 384,
+          "audio": 164,
           "voice": 58,
           "text": 173,
-          "code": 145,
+          "code": 146,
           "music": 162,
-          "marketing": 119
+          "marketing": 120
         }
       }
     },
@@ -617,6 +617,19 @@
         "steam_url": "https://store.steampowered.com/app/5768570/"
       },
       {
+        "appid": 5733960,
+        "name": "Pair Power Party Plot",
+        "release_date": "2027-01-01",
+        "price_usd": 3.59,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Strategy"
+        ],
+        "disclosure_snippet": "Claude Code was used as an assistant AI for programming tasks, code-generated assets and localization.",
+        "steam_url": "https://store.steampowered.com/app/5733960/"
+      },
+      {
         "appid": 5731980,
         "name": "Ruckus Wars",
         "release_date": "2027-01-01",
@@ -788,6 +801,24 @@
         "steam_url": "https://store.steampowered.com/app/5500820/"
       },
       {
+        "appid": 5500400,
+        "name": "Life Protocol",
+        "release_date": "2027-01-01",
+        "price_usd": 5.39,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Casual",
+          "Indie",
+          "Racing",
+          "Simulation",
+          "Sports",
+          "Strategy"
+        ],
+        "disclosure_snippet": "Generative AI was used during development to create selected visual assets, character animations, and promotional artwork featuring RexA and RevA.",
+        "steam_url": "https://store.steampowered.com/app/5500400/"
+      },
+      {
         "appid": 5491540,
         "name": "\u55b5\u5854\u570d\u57ce / Cat Tower Siege",
         "release_date": "2027-01-01",
@@ -862,28 +893,6 @@
         ],
         "disclosure_snippet": "All artwork was generated using AI.",
         "steam_url": "https://store.steampowered.com/app/5384780/"
-      },
-      {
-        "appid": 5325230,
-        "name": "Azzog's Idle Asteroid",
-        "release_date": "2027-01-01",
-        "price_usd": 4.24,
-        "genres": [
-          "Casual"
-        ],
-        "disclosure_snippet": "I used AI tooling 100% for coding, art and music.",
-        "steam_url": "https://store.steampowered.com/app/5325230/"
-      },
-      {
-        "appid": 5268510,
-        "name": "Eureka's Puff Kitty",
-        "release_date": "2027-01-01",
-        "price_usd": 9.89,
-        "genres": [
-          "Indie"
-        ],
-        "disclosure_snippet": "The game's artwork combines manually created assets, purchased assets, and generative AI-assisted content. Approximately 90% of the game code was created with generative AI assistance. The non-Chinese store page descriptions and translations were also created with generative AI assistance.",
-        "steam_url": "https://store.steampowered.com/app/5268510/"
       }
     ]
   }
