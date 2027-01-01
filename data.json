@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:13:06.613110+00:00",
+  "generated_at": "2027-01-01T15:03:58.533292+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,16 +9,16 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 736,
-      "ai_disclosed": 489,
+      "checked_released_games": 744,
+      "ai_disclosed": 494,
       "disclosed_share_pct": 66.4,
-      "unknown_or_unreleased": 478
+      "unknown_or_unreleased": 481
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "checked": 93,
-        "disclosed": 59,
+        "checked": 101,
+        "disclosed": 64,
         "share_pct": 63.4
       },
       {
@@ -51,39 +51,39 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 554,
-          "disclosed": 371,
+          "checked": 561,
+          "disclosed": 376,
           "share_pct": 67.0
         },
         {
           "genre": "Casual",
-          "checked": 384,
-          "disclosed": 257,
-          "share_pct": 66.9
+          "checked": 390,
+          "disclosed": 260,
+          "share_pct": 66.7
         },
         {
           "genre": "Simulation",
-          "checked": 226,
-          "disclosed": 166,
-          "share_pct": 73.5
+          "checked": 228,
+          "disclosed": 167,
+          "share_pct": 73.2
         },
         {
           "genre": "Action",
-          "checked": 207,
-          "disclosed": 139,
-          "share_pct": 67.1
+          "checked": 211,
+          "disclosed": 141,
+          "share_pct": 66.8
         },
         {
           "genre": "Strategy",
-          "checked": 191,
-          "disclosed": 134,
-          "share_pct": 70.2
+          "checked": 193,
+          "disclosed": 135,
+          "share_pct": 69.9
         },
         {
           "genre": "Adventure",
-          "checked": 154,
-          "disclosed": 101,
-          "share_pct": 65.6
+          "checked": 155,
+          "disclosed": 102,
+          "share_pct": 65.8
         },
         {
           "genre": "Early Access",
@@ -99,9 +99,9 @@
         },
         {
           "genre": "Free To Play",
-          "checked": 86,
-          "disclosed": 53,
-          "share_pct": 61.6
+          "checked": 87,
+          "disclosed": 54,
+          "share_pct": 62.1
         },
         {
           "genre": "Sports",
@@ -185,20 +185,20 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 87,
-          "disclosed": 53,
-          "share_pct": 60.9
+          "checked": 88,
+          "disclosed": 54,
+          "share_pct": 61.4
         },
         {
           "band": "Under $5",
-          "checked": 347,
-          "disclosed": 231,
-          "share_pct": 66.6
+          "checked": 351,
+          "disclosed": 233,
+          "share_pct": 66.4
         },
         {
           "band": "$5-15",
-          "checked": 279,
-          "disclosed": 189,
+          "checked": 282,
+          "disclosed": 191,
           "share_pct": 67.7
         },
         {
@@ -221,23 +221,23 @@
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 736,
-        "paid_games": 649,
-        "free_games": 87,
+        "counted_games": 744,
+        "paid_games": 656,
+        "free_games": 88,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 489,
-        "disclosed_with_snippet": 489,
+        "disclosed_total": 494,
+        "disclosed_with_snippet": 494,
         "mentions": {
-          "art": 375,
-          "audio": 160,
-          "voice": 56,
-          "text": 171,
-          "code": 142,
-          "music": 158,
-          "marketing": 117
+          "art": 380,
+          "audio": 163,
+          "voice": 58,
+          "text": 173,
+          "code": 145,
+          "music": 162,
+          "marketing": 119
         }
       }
     },
@@ -441,6 +441,18 @@
         "steam_url": "https://store.steampowered.com/app/5840880/"
       },
       {
+        "appid": 5838920,
+        "name": "Ironwood Hold",
+        "release_date": "2027-01-01",
+        "price_usd": 13.49,
+        "genres": [
+          "Indie",
+          "Strategy"
+        ],
+        "disclosure_snippet": "The game's artwork (towers, creatures, maps, portraits, story paintings and logo) was generated with an AI image model, Google Gemini, to the developer's designs, then cut and corrected. The voices, music and sound effects were generated with ElevenLabs from the game's script. The story's dialogue was written with an AI writing assistant under the developer's direction. The store page images and the trailer use the same artwork and voices.",
+        "steam_url": "https://store.steampowered.com/app/5838920/"
+      },
+      {
         "appid": 5838550,
         "name": "A Cat's Fishing Journey",
         "release_date": "2027-01-01",
@@ -490,6 +502,18 @@
         "steam_url": "https://store.steampowered.com/app/5825150/"
       },
       {
+        "appid": 5819680,
+        "name": "Wayfellow",
+        "release_date": "2027-01-01",
+        "price_usd": 11.04,
+        "genres": [
+          "Casual",
+          "Indie"
+        ],
+        "disclosure_snippet": "Much of Wayfellow's pixel art (tiles, objects, characters and the store artwork) and all of its music were made with generative AI tools (PixelLab), then chosen, edited and put together by the developer. The store and in-game text was written with the help of an AI assistant. The sound effects are synthesised in code. Nothing is generated by AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/5819680/"
+      },
+      {
         "appid": 5818780,
         "name": "Card Okey",
         "release_date": "2027-01-01",
@@ -501,6 +525,19 @@
         ],
         "disclosure_snippet": "The in-game animations and language translations were made with AI. Only some of the card designs were generated with AI; the rest of the in-game content was created as pixel art.",
         "steam_url": "https://store.steampowered.com/app/5818780/"
+      },
+      {
+        "appid": 5794170,
+        "name": "Bunny Adventure: Golden Carrot",
+        "release_date": "2027-01-01",
+        "price_usd": 2.99,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "disclosure_snippet": "This game uses pre-generated AI only for certain UI background images and promotional store visuals. These assets were created before release and remain fixed. The game does not include any live AI generation during gamepla",
+        "steam_url": "https://store.steampowered.com/app/5794170/"
       },
       {
         "appid": 5791890,
@@ -630,6 +667,20 @@
         ],
         "disclosure_snippet": "We used generative tools to create some artwork, promotional material, and to help write game text. These assets are prepared during development. No AI content is generated during play.",
         "steam_url": "https://store.steampowered.com/app/5674150/"
+      },
+      {
+        "appid": 5672320,
+        "name": "Mine Puncher",
+        "release_date": "2027-01-01",
+        "price_usd": 3.95,
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Generative AI tools were used during development to create pre-made content, all of it reviewed and edited by the developer: 3D models (tools, vacuums, treasures, miners and props), 2D art (interface icons, illustrations, logo and store artwork), the intro video and the cinematic trailer, sound effects and short voice clips, the trailer music, and the translations of the game. AI coding assistance was also used. Nothing is generated by AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/5672320/"
       },
       {
         "appid": 5654130,
@@ -833,60 +884,6 @@
         ],
         "disclosure_snippet": "The game's artwork combines manually created assets, purchased assets, and generative AI-assisted content. Approximately 90% of the game code was created with generative AI assistance. The non-Chinese store page descriptions and translations were also created with generative AI assistance.",
         "steam_url": "https://store.steampowered.com/app/5268510/"
-      },
-      {
-        "appid": 5068000,
-        "name": "Rogue Space Convoy",
-        "release_date": "2027-01-01",
-        "price_usd": 7.79,
-        "genres": [
-          "Action",
-          "Casual",
-          "Indie"
-        ],
-        "disclosure_snippet": "This game has two soundtracks. One is human-made and one is AI-Enhanced. Players have the option of choosing between the two. AI was used for art, sound effects, and programming.",
-        "steam_url": "https://store.steampowered.com/app/5068000/"
-      },
-      {
-        "appid": 4902130,
-        "name": "\u5d07\u796f\u6a21\u62df\u5668",
-        "release_date": "2027-01-01",
-        "price_usd": 0.0,
-        "genres": [
-          "RPG",
-          "Simulation",
-          "Strategy",
-          "Free To Play",
-          "Early Access"
-        ],
-        "disclosure_snippet": "Pre-generated content: character portraits, event illustrations, UI and background artwork, and cutscene videos were created with generative AI tools, then selected, edited and composited by the developer. [Some voice-over was also produced with AI.] Live-generated content: during play, the game sends the current situation and character settings to a large language model service; the returned text (ministers' dialogue, memorials to the throne, plot deduction) is shown in the game in real time. S",
-        "steam_url": "https://store.steampowered.com/app/4902130/"
-      },
-      {
-        "appid": 4845440,
-        "name": "Upscale Video Photo Image - Huiyu AI",
-        "release_date": "2027-01-01",
-        "price_usd": 4.19,
-        "genres": [
-          "Photo Editing",
-          "Utilities",
-          "Video Production"
-        ],
-        "disclosure_snippet": "This software uses local AI upscaling models to enhance the resolution of images and videos provided by the user. The AI does not generate new, standalone content; its role is to upscale and reconstruct detail in the user\u2019s existing low-resolution material. All inference is performed locally on the user\u2019s machine\u2014no internet connection, no uploads, and no cloud-based generative services are used. The built-in models are fixed super-resolution models and do not include text-to-image, text-to-vide",
-        "steam_url": "https://store.steampowered.com/app/4845440/"
-      },
-      {
-        "appid": 4816410,
-        "name": "Echoes In Static",
-        "release_date": "2027-01-01",
-        "price_usd": 7.99,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Early Access"
-        ],
-        "disclosure_snippet": "AI was used to help make some assets for in game playability being EX-01 and EX-02 to make a basis for the game, these assets however due to topology issues and other issues or missing Model functionality, these models are heavily edited, rigged, and reworked and animated before importing into the engine for correct functionality using Blender. (This Tag is temporary as these assets Mentioned are being reworked to get this tag off of the game, EX-01 has finished his rework and once the official ",
-        "steam_url": "https://store.steampowered.com/app/4816410/"
       }
     ]
   }
