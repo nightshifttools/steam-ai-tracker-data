@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:07:04.301170+00:00",
+  "generated_at": "2027-01-01T19:57:39.476637+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,17 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 775,
-      "ai_disclosed": 515,
+      "checked_released_games": 785,
+      "ai_disclosed": 522,
       "disclosed_share_pct": 66.5,
-      "unknown_or_unreleased": 502
+      "unknown_or_unreleased": 503
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "checked": 132,
-        "disclosed": 85,
-        "share_pct": 64.4
+        "checked": 142,
+        "disclosed": 92,
+        "share_pct": 64.8
       },
       {
         "date": "2026-12-31",
@@ -51,39 +51,39 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 580,
-          "disclosed": 390,
-          "share_pct": 67.2
+          "checked": 586,
+          "disclosed": 395,
+          "share_pct": 67.4
         },
         {
           "genre": "Casual",
-          "checked": 410,
-          "disclosed": 273,
-          "share_pct": 66.6
+          "checked": 417,
+          "disclosed": 279,
+          "share_pct": 66.9
         },
         {
           "genre": "Simulation",
-          "checked": 238,
-          "disclosed": 173,
-          "share_pct": 72.7
+          "checked": 243,
+          "disclosed": 177,
+          "share_pct": 72.8
         },
         {
           "genre": "Action",
-          "checked": 225,
-          "disclosed": 151,
-          "share_pct": 67.1
+          "checked": 226,
+          "disclosed": 152,
+          "share_pct": 67.3
         },
         {
           "genre": "Strategy",
-          "checked": 199,
-          "disclosed": 140,
-          "share_pct": 70.4
+          "checked": 201,
+          "disclosed": 141,
+          "share_pct": 70.1
         },
         {
           "genre": "Adventure",
-          "checked": 161,
+          "checked": 162,
           "disclosed": 107,
-          "share_pct": 66.5
+          "share_pct": 66.0
         },
         {
           "genre": "Early Access",
@@ -99,9 +99,9 @@
         },
         {
           "genre": "Free To Play",
-          "checked": 92,
-          "disclosed": 57,
-          "share_pct": 62.0
+          "checked": 93,
+          "disclosed": 58,
+          "share_pct": 62.4
         },
         {
           "genre": "Sports",
@@ -111,9 +111,9 @@
         },
         {
           "genre": "Massively Multiplayer",
-          "checked": 22,
+          "checked": 23,
           "disclosed": 12,
-          "share_pct": 54.5
+          "share_pct": 52.2
         },
         {
           "genre": "Racing",
@@ -185,27 +185,27 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 93,
-          "disclosed": 57,
-          "share_pct": 61.3
+          "checked": 94,
+          "disclosed": 58,
+          "share_pct": 61.7
         },
         {
           "band": "Under $5",
-          "checked": 362,
-          "disclosed": 242,
-          "share_pct": 66.9
+          "checked": 366,
+          "disclosed": 244,
+          "share_pct": 66.7
         },
         {
           "band": "$5-15",
-          "checked": 297,
-          "disclosed": 200,
+          "checked": 300,
+          "disclosed": 202,
           "share_pct": 67.3
         },
         {
           "band": "Over $15",
-          "checked": 23,
-          "disclosed": 16,
-          "share_pct": 69.6
+          "checked": 25,
+          "disclosed": 18,
+          "share_pct": 72.0
         },
         {
           "band": "Unknown",
@@ -221,23 +221,23 @@
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 775,
-        "paid_games": 682,
-        "free_games": 93,
+        "counted_games": 785,
+        "paid_games": 691,
+        "free_games": 94,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 515,
-        "disclosed_with_snippet": 515,
+        "disclosed_total": 522,
+        "disclosed_with_snippet": 522,
         "mentions": {
-          "art": 394,
-          "audio": 168,
-          "voice": 62,
-          "text": 181,
-          "code": 151,
-          "music": 165,
-          "marketing": 123
+          "art": 397,
+          "audio": 173,
+          "voice": 65,
+          "text": 183,
+          "code": 152,
+          "music": 168,
+          "marketing": 126
         }
       }
     },
@@ -436,6 +436,32 @@
         ],
         "disclosure_snippet": "Turtle Soup Detective uses an offline, on-device AI language model that runs entirely on your PC to judge whether your questions should be answered \"Yes\", \"No\" or \"Irrelevant\". The AI does not write story text\u2014all cases, host lines and solutions are pre-written by the developer\u2014and nothing you type or speak is sent online. When Host Voice is enabled, the host reads cases and answers aloud using on-device AI text-to-speech, which can be turned off any time in Settings. Some artwork, such as the h",
         "steam_url": "https://store.steampowered.com/app/5855120/"
+      },
+      {
+        "appid": 5852230,
+        "name": "A Little Grass on Mars",
+        "release_date": "2027-01-01",
+        "price_usd": 6.79,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Some content in this game was created with the help of generative AI tools and then reviewed and edited by the developer: the astronaut cat character model and its animations (Tripo AI), several 3D models, sound effects and the ambient soundtrack (produced with AI coding assistants), UI translations and the store page text. No content is generated by AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/5852230/"
+      },
+      {
+        "appid": 5849740,
+        "name": "Freight Empire",
+        "release_date": "2027-01-01",
+        "price_usd": 16.99,
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "disclosure_snippet": "We have used AI to translate the game in multiple languages. If the game sells we gonna hire freelancers to check the available languages.",
+        "steam_url": "https://store.steampowered.com/app/5849740/"
       },
       {
         "appid": 5849640,
@@ -758,6 +784,30 @@
         "steam_url": "https://store.steampowered.com/app/5687680/"
       },
       {
+        "appid": 5679500,
+        "name": "\u00c7i\u011fdem",
+        "release_date": "2027-01-01",
+        "price_usd": 2.79,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Some of the game's pre-made content was created with the help of AI tools and then reviewed and edited by the developer: 2D visuals (textures, logo, store and library art), music and ambient sounds, the translations into 18 languages, and the store page texts. The seed-cracking and rotten-seed sound effects were made by the developer. The game does not generate any content with AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/5679500/"
+      },
+      {
+        "appid": 5676320,
+        "name": "Octo Reticula - Tropical Island",
+        "release_date": "2027-01-01",
+        "price_usd": 19.99,
+        "genres": [
+          "Casual"
+        ],
+        "disclosure_snippet": "How was artificial intelligence used in the development of Octo Reticula? AI was used only for the creation Aleese Clark's voice in the audios. But to be clear, her audio content, the words she is speaking, was written by human developers, not AI. Otherwise, all other aspects of the game\u2019s content was created by human developers, including all the designs, questions and answers. Some AI websites were used to find IT solutions.",
+        "steam_url": "https://store.steampowered.com/app/5676320/"
+      },
+      {
         "appid": 5674150,
         "name": "American Craps",
         "release_date": "2027-01-01",
@@ -834,58 +884,6 @@
         ],
         "disclosure_snippet": "This game has had the assistance of \"Brave Leo AI\" with some parts of the coding but heavily modified to work correctly. Such as the code will be manually made first then given to the AI to work upon. Voices in the game use: \"PierrunoYT - Kokoro-TTS-Local\", \"ttsMP3\" Some artwork was generated with the combination of \"RunDiffusion/Juggernaut-XL-9\" and \"xinsir/controlnet-union-sdxl-1.0\". Mostly stations, platforms, ships, portraits, wormholes and backgrounds.",
         "steam_url": "https://store.steampowered.com/app/5626250/"
-      },
-      {
-        "appid": 5620890,
-        "name": "Trade Counter Simulator",
-        "release_date": "2027-01-01",
-        "price_usd": 11.99,
-        "genres": [
-          "Casual",
-          "Simulation",
-          "Early Access"
-        ],
-        "disclosure_snippet": "Customer voice lines were generated with an open-source text-to-speech model.",
-        "steam_url": "https://store.steampowered.com/app/5620890/"
-      },
-      {
-        "appid": 5619130,
-        "name": "Tempel cars 64",
-        "release_date": "2027-01-01",
-        "price_usd": 1.99,
-        "genres": [
-          "Action",
-          "Casual",
-          "Racing"
-        ],
-        "disclosure_snippet": "Generative Al was used as an assistance tool during the development, including assistance with programming/code, visual assets, artwork, and game content. Generative Al was also used to assist with some promotional and Steam Store artwork. All Al- assisted content was reviewed and integrated by the developer. The game does not generate Al content during gameplay.",
-        "steam_url": "https://store.steampowered.com/app/5619130/"
-      },
-      {
-        "appid": 5616590,
-        "name": "Nail art Shop",
-        "release_date": "2027-01-01",
-        "price_usd": 14.99,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation",
-          "Early Access"
-        ],
-        "disclosure_snippet": "During the development of Nail art Shop, we used generative AI tools to help create some of the visuals, 3D models, music and voice recordings, and to assist with translations of the interface and dialogue. This content is prepared in advance. The game does not generate AI content while you play.",
-        "steam_url": "https://store.steampowered.com/app/5616590/"
-      },
-      {
-        "appid": 5597660,
-        "name": "Me is What?",
-        "release_date": "2027-01-01",
-        "price_usd": 5.39,
-        "genres": [
-          "Casual",
-          "Indie"
-        ],
-        "disclosure_snippet": "Generative AI was used to create item illustrations, selected interface and title artwork, store and promotional artwork, some 3D environment props, and the menu and match music. These assets were created before release. No AI content is generated during gameplay.",
-        "steam_url": "https://store.steampowered.com/app/5597660/"
       }
     ]
   }
