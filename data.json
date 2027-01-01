@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:18:11.337670+00:00",
+  "generated_at": "2027-01-01T07:33:55.914416+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,10 +9,10 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 634,
-      "ai_disclosed": 428,
-      "disclosed_share_pct": 67.5,
-      "unknown_or_unreleased": 438
+      "checked_released_games": 643,
+      "ai_disclosed": 431,
+      "disclosed_share_pct": 67.0,
+      "unknown_or_unreleased": 447
     },
     "daily": [
       {
@@ -23,9 +23,9 @@
       },
       {
         "date": "2026-12-31",
-        "checked": 165,
-        "disclosed": 117,
-        "share_pct": 70.9
+        "checked": 174,
+        "disclosed": 120,
+        "share_pct": 69.0
       },
       {
         "date": "2026-12-30",
@@ -51,57 +51,57 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 478,
-          "disclosed": 323,
-          "share_pct": 67.6
+          "checked": 484,
+          "disclosed": 325,
+          "share_pct": 67.1
         },
         {
           "genre": "Casual",
-          "checked": 332,
-          "disclosed": 224,
-          "share_pct": 67.5
+          "checked": 336,
+          "disclosed": 226,
+          "share_pct": 67.3
         },
         {
           "genre": "Simulation",
-          "checked": 198,
-          "disclosed": 146,
-          "share_pct": 73.7
+          "checked": 200,
+          "disclosed": 147,
+          "share_pct": 73.5
         },
         {
           "genre": "Action",
-          "checked": 180,
+          "checked": 183,
           "disclosed": 123,
-          "share_pct": 68.3
+          "share_pct": 67.2
         },
         {
           "genre": "Strategy",
-          "checked": 162,
+          "checked": 164,
           "disclosed": 112,
-          "share_pct": 69.1
+          "share_pct": 68.3
         },
         {
           "genre": "Adventure",
-          "checked": 141,
+          "checked": 142,
           "disclosed": 97,
-          "share_pct": 68.8
+          "share_pct": 68.3
         },
         {
           "genre": "Early Access",
-          "checked": 102,
+          "checked": 103,
           "disclosed": 70,
-          "share_pct": 68.6
+          "share_pct": 68.0
         },
         {
           "genre": "RPG",
-          "checked": 92,
+          "checked": 94,
           "disclosed": 63,
-          "share_pct": 68.5
+          "share_pct": 67.0
         },
         {
           "genre": "Free To Play",
-          "checked": 75,
+          "checked": 78,
           "disclosed": 49,
-          "share_pct": 65.3
+          "share_pct": 62.8
         },
         {
           "genre": "Sports",
@@ -111,15 +111,15 @@
         },
         {
           "genre": "Massively Multiplayer",
-          "checked": 18,
+          "checked": 19,
           "disclosed": 10,
-          "share_pct": 55.6
+          "share_pct": 52.6
         },
         {
           "genre": "Utilities",
-          "checked": 11,
-          "disclosed": 7,
-          "share_pct": 63.6
+          "checked": 12,
+          "disclosed": 8,
+          "share_pct": 66.7
         },
         {
           "genre": "Racing",
@@ -129,21 +129,21 @@
         },
         {
           "genre": "Game Development",
-          "checked": 4,
+          "checked": 5,
           "disclosed": 1,
-          "share_pct": 25.0
+          "share_pct": 20.0
+        },
+        {
+          "genre": "Design & Illustration",
+          "checked": 4,
+          "disclosed": 2,
+          "share_pct": 50.0
         },
         {
           "genre": "Audio Production",
           "checked": 3,
           "disclosed": 3,
           "share_pct": 100.0
-        },
-        {
-          "genre": "Design & Illustration",
-          "checked": 3,
-          "disclosed": 2,
-          "share_pct": 66.7
         },
         {
           "genre": "Animation & Modeling",
@@ -174,25 +174,31 @@
           "checked": 1,
           "disclosed": 1,
           "share_pct": 100.0
+        },
+        {
+          "genre": "Web Publishing",
+          "checked": 1,
+          "disclosed": 0,
+          "share_pct": 0.0
         }
       ],
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 76,
+          "checked": 79,
           "disclosed": 49,
-          "share_pct": 64.5
+          "share_pct": 62.0
         },
         {
           "band": "Under $5",
-          "checked": 297,
-          "disclosed": 200,
-          "share_pct": 67.3
+          "checked": 300,
+          "disclosed": 201,
+          "share_pct": 67.0
         },
         {
           "band": "$5-15",
-          "checked": 239,
-          "disclosed": 164,
+          "checked": 242,
+          "disclosed": 166,
           "share_pct": 68.6
         },
         {
@@ -209,29 +215,29 @@
         }
       ],
       "median_price_paid": 4.99,
-      "free_share_pct": 12.0,
+      "free_share_pct": 12.3,
       "price_basis": {
         "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 634,
-        "paid_games": 558,
-        "free_games": 76,
+        "counted_games": 643,
+        "paid_games": 564,
+        "free_games": 79,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 428,
-        "disclosed_with_snippet": 428,
+        "disclosed_total": 431,
+        "disclosed_with_snippet": 431,
         "mentions": {
-          "art": 324,
-          "audio": 142,
+          "art": 326,
+          "audio": 143,
           "voice": 46,
-          "text": 148,
-          "code": 120,
-          "music": 137,
-          "marketing": 98
+          "text": 149,
+          "code": 121,
+          "music": 138,
+          "marketing": 99
         }
       }
     },
@@ -593,6 +599,17 @@
         "steam_url": "https://store.steampowered.com/app/5803680/"
       },
       {
+        "appid": 5801680,
+        "name": "LCD to CRT",
+        "release_date": "2026-12-31",
+        "price_usd": 5.94,
+        "genres": [
+          "Utilities"
+        ],
+        "disclosure_snippet": "Some of the example images and video on this store page use AI-generated pixel art, made only to show the effect on a sample picture. It is not part of the program. The program's translations into languages other than English were also made with AI assistance. LCD to CRT does not use AI while it runs: the effect is drawn entirely by the program's own shaders.",
+        "steam_url": "https://store.steampowered.com/app/5801680/"
+      },
+      {
         "appid": 5788310,
         "name": "Santa\u2019s Candy Factory Rampage",
         "release_date": "2026-12-31",
@@ -621,6 +638,18 @@
         ],
         "disclosure_snippet": "Multiple digital avatars in this game are powered by AI agents. When players interact with these avatars, the agents use generative artificial intelligence to generate real-time responses based on the player's input and the conversational context.",
         "steam_url": "https://store.steampowered.com/app/5784250/"
+      },
+      {
+        "appid": 5781920,
+        "name": "A Home for Every Thing",
+        "release_date": "2026-12-31",
+        "price_usd": 6.39,
+        "genres": [
+          "Casual",
+          "Indie"
+        ],
+        "disclosure_snippet": "Story text, item captions, translations and store text were drafted with an AI assistant and edited by the developer. Art is baked from CC0/CC-BY 3D models by our own tool. Music and sound are by human artists.",
+        "steam_url": "https://store.steampowered.com/app/5781920/"
       },
       {
         "appid": 5780030,
@@ -848,33 +877,6 @@
         ],
         "disclosure_snippet": "During the development of Quadrato, generative AI was used to create illustrations for story scenes, level backgrounds and other visual assets, as well as music and sound effects. It also assisted with translating the game's text.",
         "steam_url": "https://store.steampowered.com/app/5684850/"
-      },
-      {
-        "appid": 5669610,
-        "name": "Delveryn",
-        "release_date": "2026-12-31",
-        "price_usd": 4.89,
-        "genres": [
-          "RPG",
-          "Early Access"
-        ],
-        "disclosure_snippet": "Pre-generated AI content:artwork (menu art, logo, scene and character illustrations); voice lines for the seven story characters, sound effects and music. Texts were written with AI assistance. All of it was created before release; nothing is generated live while you play.",
-        "steam_url": "https://store.steampowered.com/app/5669610/"
-      },
-      {
-        "appid": 5662510,
-        "name": "WHO SLAPPED MY BUTT?!",
-        "release_date": "2026-12-31",
-        "price_usd": 0.0,
-        "genres": [
-          "Casual",
-          "Indie",
-          "RPG",
-          "Free To Play",
-          "Early Access"
-        ],
-        "disclosure_snippet": "Generative AI tools helped create and refine selected artwork, including the in-game title logo and promotional illustrations. AI tools also assisted with some localized text.",
-        "steam_url": "https://store.steampowered.com/app/5662510/"
       }
     ]
   }
