@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:59:24.975678+00:00",
+  "generated_at": "2027-01-01T17:49:59.874819+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,17 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 756,
-      "ai_disclosed": 503,
-      "disclosed_share_pct": 66.5,
-      "unknown_or_unreleased": 485
+      "checked_released_games": 761,
+      "ai_disclosed": 507,
+      "disclosed_share_pct": 66.6,
+      "unknown_or_unreleased": 493
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "checked": 113,
-        "disclosed": 73,
-        "share_pct": 64.6
+        "checked": 118,
+        "disclosed": 77,
+        "share_pct": 65.3
       },
       {
         "date": "2026-12-31",
@@ -51,27 +51,27 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 567,
-          "disclosed": 381,
-          "share_pct": 67.2
+          "checked": 570,
+          "disclosed": 384,
+          "share_pct": 67.4
         },
         {
           "genre": "Casual",
-          "checked": 395,
-          "disclosed": 264,
-          "share_pct": 66.8
+          "checked": 399,
+          "disclosed": 267,
+          "share_pct": 66.9
         },
         {
           "genre": "Simulation",
-          "checked": 230,
-          "disclosed": 169,
-          "share_pct": 73.5
+          "checked": 232,
+          "disclosed": 170,
+          "share_pct": 73.3
         },
         {
           "genre": "Action",
-          "checked": 217,
-          "disclosed": 145,
-          "share_pct": 66.8
+          "checked": 221,
+          "disclosed": 149,
+          "share_pct": 67.4
         },
         {
           "genre": "Strategy",
@@ -81,39 +81,39 @@
         },
         {
           "genre": "Adventure",
-          "checked": 157,
-          "disclosed": 104,
-          "share_pct": 66.2
+          "checked": 160,
+          "disclosed": 107,
+          "share_pct": 66.9
         },
         {
           "genre": "Early Access",
-          "checked": 121,
-          "disclosed": 84,
-          "share_pct": 69.4
+          "checked": 122,
+          "disclosed": 85,
+          "share_pct": 69.7
         },
         {
           "genre": "RPG",
-          "checked": 105,
-          "disclosed": 71,
-          "share_pct": 67.6
+          "checked": 108,
+          "disclosed": 74,
+          "share_pct": 68.5
         },
         {
           "genre": "Free To Play",
-          "checked": 88,
-          "disclosed": 55,
-          "share_pct": 62.5
+          "checked": 89,
+          "disclosed": 56,
+          "share_pct": 62.9
         },
         {
           "genre": "Sports",
-          "checked": 29,
-          "disclosed": 19,
-          "share_pct": 65.5
+          "checked": 30,
+          "disclosed": 20,
+          "share_pct": 66.7
         },
         {
           "genre": "Massively Multiplayer",
-          "checked": 19,
-          "disclosed": 10,
-          "share_pct": 52.6
+          "checked": 21,
+          "disclosed": 12,
+          "share_pct": 57.1
         },
         {
           "genre": "Racing",
@@ -185,20 +185,20 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 89,
-          "disclosed": 55,
-          "share_pct": 61.8
+          "checked": 90,
+          "disclosed": 56,
+          "share_pct": 62.2
         },
         {
           "band": "Under $5",
-          "checked": 357,
-          "disclosed": 237,
-          "share_pct": 66.4
+          "checked": 358,
+          "disclosed": 238,
+          "share_pct": 66.5
         },
         {
           "band": "$5-15",
-          "checked": 287,
-          "disclosed": 195,
+          "checked": 290,
+          "disclosed": 197,
           "share_pct": 67.9
         },
         {
@@ -221,22 +221,22 @@
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 756,
-        "paid_games": 667,
-        "free_games": 89,
+        "counted_games": 761,
+        "paid_games": 671,
+        "free_games": 90,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 503,
-        "disclosed_with_snippet": 503,
+        "disclosed_total": 507,
+        "disclosed_with_snippet": 507,
         "mentions": {
-          "art": 387,
-          "audio": 165,
-          "voice": 59,
-          "text": 174,
-          "code": 148,
-          "music": 162,
+          "art": 390,
+          "audio": 167,
+          "voice": 60,
+          "text": 177,
+          "code": 149,
+          "music": 163,
           "marketing": 121
         }
       }
@@ -294,6 +294,20 @@
         "steam_url": "https://store.steampowered.com/app/5871130/"
       },
       {
+        "appid": 5870180,
+        "name": "Fists in the Downpour",
+        "release_date": "2027-01-01",
+        "price_usd": 9.99,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Casual",
+          "RPG"
+        ],
+        "disclosure_snippet": "We used generative AI during development to create the cover art and the two character selection portraits, and to assist with portions of the game\u2019s text, artwork, and sound. The shipped game presents these materials through its bundled assets and game code. It does not use generative AI at runtime.",
+        "steam_url": "https://store.steampowered.com/app/5870180/"
+      },
+      {
         "appid": 5869650,
         "name": "Apocalypse Fortress: Incremental",
         "release_date": "2027-01-01",
@@ -318,6 +332,21 @@
         ],
         "disclosure_snippet": "Tools used for coding, sound effects, menu buttons, music.",
         "steam_url": "https://store.steampowered.com/app/5869630/"
+      },
+      {
+        "appid": 5865920,
+        "name": "Gilded Vigil",
+        "release_date": "2027-01-01",
+        "price_usd": 3.6,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Casual",
+          "Indie",
+          "RPG"
+        ],
+        "disclosure_snippet": "Gilded Vigil uses content created with the help of generative AI during development. This includes hero art, backgrounds, icons and story-scene illustrations, the voices in story scenes, and some music and sound effects. All of it was made in advance, then assembled and edited by the developer, and it is complete when you download the game. The game does not generate any new AI content while you play, and it sends no data to AI services.",
+        "steam_url": "https://store.steampowered.com/app/5865920/"
       },
       {
         "appid": 5864470,
@@ -797,6 +826,22 @@
         "steam_url": "https://store.steampowered.com/app/5589780/"
       },
       {
+        "appid": 5577350,
+        "name": "Factory Operators",
+        "release_date": "2027-01-01",
+        "price_usd": 8.49,
+        "genres": [
+          "Action",
+          "Indie",
+          "Massively Multiplayer",
+          "Simulation",
+          "Sports",
+          "Early Access"
+        ],
+        "disclosure_snippet": "2D images and text translation into 19 languages.",
+        "steam_url": "https://store.steampowered.com/app/5577350/"
+      },
+      {
         "appid": 5548850,
         "name": "Spider Survival!",
         "release_date": "2027-01-01",
@@ -852,44 +897,6 @@
         ],
         "disclosure_snippet": "Generative AI was used during development to create selected visual assets, character animations, and promotional artwork featuring RexA and RevA.",
         "steam_url": "https://store.steampowered.com/app/5500400/"
-      },
-      {
-        "appid": 5491540,
-        "name": "\u55b5\u5854\u570d\u57ce / Cat Tower Siege",
-        "release_date": "2027-01-01",
-        "price_usd": 4.49,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Strategy"
-        ],
-        "disclosure_snippet": "The game uses pre-generated AI-assisted artwork, including promotional images, title-screen backgrounds, localized title logos, interface illustrations, icons, and textures. Music and sound effects were generated with Stable Audio tools and edited before use. Some game text and translations were also prepared with AI assistance. These are fixed assets selected and edited during development. No AI content is generated during gameplay.",
-        "steam_url": "https://store.steampowered.com/app/5491540/"
-      },
-      {
-        "appid": 5490540,
-        "name": "HOSHIRA",
-        "release_date": "2027-01-01",
-        "price_usd": 4.24,
-        "genres": [
-          "Action",
-          "Indie"
-        ],
-        "disclosure_snippet": "HOSHIRA was made with the help of generative AI tools. Character concept art, scenery and interface illustrations, and store artwork were generated with AI and then selected and edited by the developer. The 3D characters and enemies started from AI-generated base models that were extensively reworked by hand. The soundtrack was created with an AI music tool, the characters' Japanese voice lines were generated with AI voice tools, the translations into all supported languages were produced with A",
-        "steam_url": "https://store.steampowered.com/app/5490540/"
-      },
-      {
-        "appid": 5434170,
-        "name": "Swish & Repeat: Basketball Idle",
-        "release_date": "2027-01-01",
-        "price_usd": 4.99,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Sports"
-        ],
-        "disclosure_snippet": "The game\u2019s music and store artwork were created with AI assistance, and AI was also used to help with the translations. No content is generated by AI while the game is running.",
-        "steam_url": "https://store.steampowered.com/app/5434170/"
       }
     ]
   }
