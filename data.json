@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:04:04.288082+00:00",
+  "generated_at": "2027-01-01T11:00:43.442174+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,17 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 677,
-      "ai_disclosed": 454,
-      "disclosed_share_pct": 67.1,
-      "unknown_or_unreleased": 455
+      "checked_released_games": 691,
+      "ai_disclosed": 463,
+      "disclosed_share_pct": 67.0,
+      "unknown_or_unreleased": 459
     },
     "daily": [
       {
         "date": "2027-01-01",
-        "checked": 34,
-        "disclosed": 24,
-        "share_pct": 70.6
+        "checked": 48,
+        "disclosed": 33,
+        "share_pct": 68.8
       },
       {
         "date": "2026-12-31",
@@ -51,57 +51,57 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 515,
-          "disclosed": 345,
-          "share_pct": 67.0
-        },
-        {
-          "genre": "Casual",
-          "checked": 362,
-          "disclosed": 242,
+          "checked": 525,
+          "disclosed": 351,
           "share_pct": 66.9
         },
         {
+          "genre": "Casual",
+          "checked": 368,
+          "disclosed": 247,
+          "share_pct": 67.1
+        },
+        {
           "genre": "Simulation",
-          "checked": 211,
-          "disclosed": 154,
-          "share_pct": 73.0
+          "checked": 214,
+          "disclosed": 157,
+          "share_pct": 73.4
         },
         {
           "genre": "Action",
-          "checked": 191,
-          "disclosed": 129,
-          "share_pct": 67.5
+          "checked": 195,
+          "disclosed": 131,
+          "share_pct": 67.2
         },
         {
           "genre": "Strategy",
-          "checked": 173,
-          "disclosed": 119,
-          "share_pct": 68.8
+          "checked": 178,
+          "disclosed": 124,
+          "share_pct": 69.7
         },
         {
           "genre": "Adventure",
-          "checked": 144,
+          "checked": 146,
           "disclosed": 99,
-          "share_pct": 68.8
+          "share_pct": 67.8
         },
         {
           "genre": "Early Access",
-          "checked": 106,
-          "disclosed": 72,
-          "share_pct": 67.9
+          "checked": 108,
+          "disclosed": 73,
+          "share_pct": 67.6
         },
         {
           "genre": "RPG",
-          "checked": 96,
-          "disclosed": 65,
-          "share_pct": 67.7
+          "checked": 98,
+          "disclosed": 67,
+          "share_pct": 68.4
         },
         {
           "genre": "Free To Play",
-          "checked": 80,
-          "disclosed": 50,
-          "share_pct": 62.5
+          "checked": 82,
+          "disclosed": 52,
+          "share_pct": 63.4
         },
         {
           "genre": "Sports",
@@ -117,15 +117,15 @@
         },
         {
           "genre": "Racing",
-          "checked": 12,
-          "disclosed": 6,
-          "share_pct": 50.0
+          "checked": 13,
+          "disclosed": 7,
+          "share_pct": 53.8
         },
         {
           "genre": "Utilities",
-          "checked": 12,
+          "checked": 13,
           "disclosed": 8,
-          "share_pct": 66.7
+          "share_pct": 61.5
         },
         {
           "genre": "Game Development",
@@ -185,21 +185,21 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 81,
-          "disclosed": 50,
-          "share_pct": 61.7
+          "checked": 83,
+          "disclosed": 52,
+          "share_pct": 62.7
         },
         {
           "band": "Under $5",
-          "checked": 320,
-          "disclosed": 214,
+          "checked": 326,
+          "disclosed": 218,
           "share_pct": 66.9
         },
         {
           "band": "$5-15",
-          "checked": 253,
-          "disclosed": 174,
-          "share_pct": 68.8
+          "checked": 259,
+          "disclosed": 177,
+          "share_pct": 68.3
         },
         {
           "band": "Over $15",
@@ -221,23 +221,23 @@
         "window_days": 30,
         "window_start": "2026-12-03",
         "window_end": "2027-01-01",
-        "counted_games": 677,
-        "paid_games": 596,
-        "free_games": 81,
+        "counted_games": 691,
+        "paid_games": 608,
+        "free_games": 83,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 454,
-        "disclosed_with_snippet": 454,
+        "disclosed_total": 463,
+        "disclosed_with_snippet": 463,
         "mentions": {
-          "art": 343,
+          "art": 351,
           "audio": 150,
-          "voice": 46,
-          "text": 153,
-          "code": 130,
-          "music": 147,
-          "marketing": 105
+          "voice": 49,
+          "text": 159,
+          "code": 131,
+          "music": 148,
+          "marketing": 107
         }
       }
     },
@@ -333,6 +333,32 @@
         "steam_url": "https://store.steampowered.com/app/5859130/"
       },
       {
+        "appid": 5855850,
+        "name": "Idle Dreamstate",
+        "release_date": "2027-01-01",
+        "price_usd": 4.24,
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Strategy"
+        ],
+        "disclosure_snippet": "Some pre-rendered 2D art assets (such as enemy portraits, item icons, and depth backgrounds) were created with AI-assisted tools during development. No AI is used to generate content during gameplay.",
+        "steam_url": "https://store.steampowered.com/app/5855850/"
+      },
+      {
+        "appid": 5855120,
+        "name": "Turtle Soup Detective",
+        "release_date": "2027-01-01",
+        "price_usd": 7.19,
+        "genres": [
+          "Casual",
+          "Indie"
+        ],
+        "disclosure_snippet": "Turtle Soup Detective uses an offline, on-device AI language model that runs entirely on your PC to judge whether your questions should be answered \"Yes\", \"No\" or \"Irrelevant\". The AI does not write story text\u2014all cases, host lines and solutions are pre-written by the developer\u2014and nothing you type or speak is sent online. When Host Voice is enabled, the host reads cases and answers aloud using on-device AI text-to-speech, which can be turned off any time in Settings. Some artwork, such as the h",
+        "steam_url": "https://store.steampowered.com/app/5855120/"
+      },
+      {
         "appid": 5841380,
         "name": "\u30c0\u30f3\u30b8\u30e7\u30f3\u30b2\u30fc\u30c8",
         "release_date": "2027-01-01",
@@ -375,6 +401,18 @@
         "steam_url": "https://store.steampowered.com/app/5838550/"
       },
       {
+        "appid": 5828670,
+        "name": "Espivan Arena",
+        "release_date": "2027-01-01",
+        "price_usd": 0.0,
+        "genres": [
+          "Strategy",
+          "Free To Play"
+        ],
+        "disclosure_snippet": "Espivan Arena includes two interface icons, the attack icon and the shield icon, created with Google Gemini during development and then placed in the game. The game does not generate images, text, or other content while you play.",
+        "steam_url": "https://store.steampowered.com/app/5828670/"
+      },
+      {
         "appid": 5818780,
         "name": "Card Okey",
         "release_date": "2027-01-01",
@@ -399,6 +437,18 @@
         ],
         "disclosure_snippet": "AI tools were used strictly to assist with the Steam store capsule/marketing artwork while all in-game 3D assets, code, and GIFs are rendered in-engine in Unity, and have not been created using generative AI.",
         "steam_url": "https://store.steampowered.com/app/5783610/"
+      },
+      {
+        "appid": 5768570,
+        "name": "Tamozhnia Simulator",
+        "release_date": "2027-01-01",
+        "price_usd": 4.49,
+        "genres": [
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Generative AI tools were used to help create the game's art, music and voices, as well as some in-game text, the store page text and its translations. All of this content was made before release. The game does not generate any AI content while you play.",
+        "steam_url": "https://store.steampowered.com/app/5768570/"
       },
       {
         "appid": 5687680,
@@ -440,6 +490,31 @@
         "steam_url": "https://store.steampowered.com/app/5653920/"
       },
       {
+        "appid": 5635340,
+        "name": "\u3059\u3070\u3089\u3057\u304d\u3053\u306e\u7570\u754c\u3078",
+        "release_date": "2027-01-01",
+        "price_usd": 8.99,
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "disclosure_snippet": "Some 3D models, images, translations and text were created with generative AI tools and edited and reviewed by the developer. The game does not generate any content with AI while it is running.",
+        "steam_url": "https://store.steampowered.com/app/5635340/"
+      },
+      {
+        "appid": 5619130,
+        "name": "Tempel cars 64",
+        "release_date": "2027-01-01",
+        "price_usd": 1.99,
+        "genres": [
+          "Action",
+          "Casual",
+          "Racing"
+        ],
+        "disclosure_snippet": "Generative Al was used as an assistance tool during the development, including assistance with programming/code, visual assets, artwork, and game content. Generative Al was also used to assist with some promotional and Steam Store artwork. All Al- assisted content was reviewed and integrated by the developer. The game does not generate Al content during gameplay.",
+        "steam_url": "https://store.steampowered.com/app/5619130/"
+      },
+      {
         "appid": 5500820,
         "name": "Learn German: Flashcard Memory Match (Vocab Trainer)",
         "release_date": "2027-01-01",
@@ -478,6 +553,19 @@
         "steam_url": "https://store.steampowered.com/app/5402540/"
       },
       {
+        "appid": 5384780,
+        "name": "IPredictedYouPredictedMe",
+        "release_date": "2027-01-01",
+        "price_usd": 0.99,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Strategy"
+        ],
+        "disclosure_snippet": "All artwork was generated using AI.",
+        "steam_url": "https://store.steampowered.com/app/5384780/"
+      },
+      {
         "appid": 5325230,
         "name": "Azzog's Idle Asteroid",
         "release_date": "2027-01-01",
@@ -500,6 +588,21 @@
         ],
         "disclosure_snippet": "This game has two soundtracks. One is human-made and one is AI-Enhanced. Players have the option of choosing between the two. AI was used for art, sound effects, and programming.",
         "steam_url": "https://store.steampowered.com/app/5068000/"
+      },
+      {
+        "appid": 4902130,
+        "name": "\u5d07\u796f\u6a21\u62df\u5668",
+        "release_date": "2027-01-01",
+        "price_usd": 0.0,
+        "genres": [
+          "RPG",
+          "Simulation",
+          "Strategy",
+          "Free To Play",
+          "Early Access"
+        ],
+        "disclosure_snippet": "Pre-generated content: character portraits, event illustrations, UI and background artwork, and cutscene videos were created with generative AI tools, then selected, edited and composited by the developer. [Some voice-over was also produced with AI.] Live-generated content: during play, the game sends the current situation and character settings to a large language model service; the returned text (ministers' dialogue, memorials to the throne, plot deduction) is shown in the game in real time. S",
+        "steam_url": "https://store.steampowered.com/app/4902130/"
       },
       {
         "appid": 4816410,
@@ -525,6 +628,20 @@
         ],
         "disclosure_snippet": "An AI assistant was used during development to help write the game's code, synthesize some sound effects and background music procedurally, and generate some level layouts. All of this content was created ahead of time during development and was personally reviewed, playtested, and adjusted by the developer. The game does not generate any AI content while it is running.",
         "steam_url": "https://store.steampowered.com/app/4263940/"
+      },
+      {
+        "appid": 4179180,
+        "name": "Auctioneer",
+        "release_date": "2027-01-01",
+        "price_usd": 7.49,
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "disclosure_snippet": "AI tools helped during development with game balancing and bug testing. Some in-game text, such as forum posts, mail and other flavour text, was generated with AI. Nothing is generated by AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/4179180/"
       },
       {
         "appid": 2781650,
@@ -765,120 +882,6 @@
         ],
         "disclosure_snippet": "Visual and some models created by ai",
         "steam_url": "https://store.steampowered.com/app/5820640/"
-      },
-      {
-        "appid": 5819900,
-        "name": "CURSED REELS",
-        "release_date": "2026-12-31",
-        "price_usd": 3.11,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Strategy"
-        ],
-        "disclosure_snippet": "background and visuals created by ai.",
-        "steam_url": "https://store.steampowered.com/app/5819900/"
-      },
-      {
-        "appid": 5819260,
-        "name": "Pluck Off",
-        "release_date": "2026-12-31",
-        "price_usd": 3.11,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation"
-        ],
-        "disclosure_snippet": "Backgrounds and models created by AI.",
-        "steam_url": "https://store.steampowered.com/app/5819260/"
-      },
-      {
-        "appid": 5818670,
-        "name": "My Cozy Idle: Garage",
-        "release_date": "2026-12-31",
-        "price_usd": 2.5,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation",
-          "Strategy"
-        ],
-        "disclosure_snippet": "Generative AI tools were used during development to assist in creating the store capsule artwork, achievement icons, and background music tracks. All generated assets were reviewed, edited, and curated by the developer. No AI generation occurs in real time during gameplay.",
-        "steam_url": "https://store.steampowered.com/app/5818670/"
-      },
-      {
-        "appid": 5818590,
-        "name": "Desktop Anthill",
-        "release_date": "2026-12-31",
-        "price_usd": 5.94,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation",
-          "Strategy"
-        ],
-        "disclosure_snippet": "AI tools (Claude) were used during development to write the code, the pixel art (drawn by scripts that generate the images), the sound effects (also generated by scripts), the text of the game and of this store page, and their translations. Everything was directed and reviewed by the developer. The game does not use AI while you play.",
-        "steam_url": "https://store.steampowered.com/app/5818590/"
-      },
-      {
-        "appid": 5818140,
-        "name": "PLC Simulator",
-        "release_date": "2026-12-31",
-        "price_usd": 29.99,
-        "genres": [
-          "Simulation"
-        ],
-        "disclosure_snippet": "I\u2019m using generative A.I. to help build this PLC simulator for technicians, aspiring engineers, and anyone interested in industrial automation. PLC programming is an in-demand skill, and hands-on training can be hard to find, and cost prohibitive. I hope to change that.",
-        "steam_url": "https://store.steampowered.com/app/5818140/"
-      },
-      {
-        "appid": 5817260,
-        "name": "One More Egg",
-        "release_date": "2026-12-31",
-        "price_usd": 4.24,
-        "genres": [
-          "Casual",
-          "Strategy"
-        ],
-        "disclosure_snippet": "various visual assets and promotional materials for One More Egg were created with the assistance of generative AI tools. All AI-generated content was reviewed, refined, and integrated by the developer to ensure consistency with the game's artistic direction and quality standards. No AI content is generated in real-time during the course of the game, and no player input or personal data is transmitted to any generative AI services.",
-        "steam_url": "https://store.steampowered.com/app/5817260/"
-      },
-      {
-        "appid": 5808670,
-        "name": "TerryRun",
-        "release_date": "2026-12-31",
-        "price_usd": 4.79,
-        "genres": [
-          "Action",
-          "Casual",
-          "Indie"
-        ],
-        "disclosure_snippet": "This game includes background music and some assets created with the help of AI tools. No AI content is generated while you play.",
-        "steam_url": "https://store.steampowered.com/app/5808670/"
-      },
-      {
-        "appid": 5808270,
-        "name": "DeadLoot",
-        "release_date": "2026-12-31",
-        "price_usd": 10.99,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Indie"
-        ],
-        "disclosure_snippet": "The music was created with a generative AI tool. AI was also used to help script 3D models, icons and store artwork, write text and translate the game. No AI content is generated while you play.",
-        "steam_url": "https://store.steampowered.com/app/5808270/"
-      },
-      {
-        "appid": 5807810,
-        "name": "Pabilo the Candle",
-        "release_date": "2026-12-31",
-        "price_usd": 5.99,
-        "genres": [
-          "Adventure"
-        ],
-        "disclosure_snippet": "AI Workflow.",
-        "steam_url": "https://store.steampowered.com/app/5807810/"
       }
     ]
   }
