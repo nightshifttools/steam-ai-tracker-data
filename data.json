@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:55:53.655282+00:00",
+  "generated_at": "2027-01-01T21:51:07.531309+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,23 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 793,
-      "ai_disclosed": 529,
-      "disclosed_share_pct": 66.7,
+      "checked_released_games": 800,
+      "ai_disclosed": 532,
+      "disclosed_share_pct": 66.5,
       "unknown_or_unreleased": 509
     },
     "daily": [
       {
+        "date": "2027-01-02",
+        "checked": 2,
+        "disclosed": 2,
+        "share_pct": 100.0
+      },
+      {
         "date": "2027-01-01",
-        "checked": 150,
-        "disclosed": 99,
-        "share_pct": 66.0
+        "checked": 155,
+        "disclosed": 100,
+        "share_pct": 64.5
       },
       {
         "date": "2026-12-31",
@@ -51,57 +57,57 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 593,
-          "disclosed": 401,
-          "share_pct": 67.6
+          "checked": 600,
+          "disclosed": 404,
+          "share_pct": 67.3
         },
         {
           "genre": "Casual",
-          "checked": 421,
-          "disclosed": 282,
-          "share_pct": 67.0
+          "checked": 424,
+          "disclosed": 283,
+          "share_pct": 66.7
         },
         {
           "genre": "Simulation",
-          "checked": 244,
+          "checked": 245,
           "disclosed": 178,
-          "share_pct": 73.0
+          "share_pct": 72.7
         },
         {
           "genre": "Action",
-          "checked": 231,
-          "disclosed": 157,
-          "share_pct": 68.0
+          "checked": 237,
+          "disclosed": 159,
+          "share_pct": 67.1
         },
         {
           "genre": "Strategy",
-          "checked": 203,
-          "disclosed": 143,
-          "share_pct": 70.4
+          "checked": 205,
+          "disclosed": 144,
+          "share_pct": 70.2
         },
         {
           "genre": "Adventure",
-          "checked": 165,
-          "disclosed": 109,
-          "share_pct": 66.1
+          "checked": 170,
+          "disclosed": 110,
+          "share_pct": 64.7
         },
         {
           "genre": "Early Access",
-          "checked": 129,
-          "disclosed": 90,
-          "share_pct": 69.8
+          "checked": 130,
+          "disclosed": 91,
+          "share_pct": 70.0
         },
         {
           "genre": "RPG",
-          "checked": 110,
-          "disclosed": 76,
-          "share_pct": 69.1
+          "checked": 113,
+          "disclosed": 78,
+          "share_pct": 69.0
         },
         {
           "genre": "Free To Play",
-          "checked": 93,
-          "disclosed": 58,
-          "share_pct": 62.4
+          "checked": 94,
+          "disclosed": 59,
+          "share_pct": 62.8
         },
         {
           "genre": "Sports",
@@ -185,27 +191,27 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 94,
-          "disclosed": 58,
-          "share_pct": 61.7
+          "checked": 95,
+          "disclosed": 59,
+          "share_pct": 62.1
         },
         {
           "band": "Under $5",
-          "checked": 369,
-          "disclosed": 247,
-          "share_pct": 66.9
+          "checked": 372,
+          "disclosed": 248,
+          "share_pct": 66.7
         },
         {
           "band": "$5-15",
-          "checked": 305,
+          "checked": 307,
           "disclosed": 206,
-          "share_pct": 67.5
+          "share_pct": 67.1
         },
         {
           "band": "Over $15",
-          "checked": 25,
-          "disclosed": 18,
-          "share_pct": 72.0
+          "checked": 26,
+          "disclosed": 19,
+          "share_pct": 73.1
         },
         {
           "band": "Unknown",
@@ -219,29 +225,57 @@
       "price_basis": {
         "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
         "window_days": 30,
-        "window_start": "2026-12-03",
-        "window_end": "2027-01-01",
-        "counted_games": 793,
-        "paid_games": 699,
-        "free_games": 94,
+        "window_start": "2026-12-04",
+        "window_end": "2027-01-02",
+        "counted_games": 800,
+        "paid_games": 705,
+        "free_games": 95,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 529,
-        "disclosed_with_snippet": 529,
+        "disclosed_total": 532,
+        "disclosed_with_snippet": 532,
         "mentions": {
-          "art": 401,
-          "audio": 175,
+          "art": 404,
+          "audio": 177,
           "voice": 66,
-          "text": 185,
+          "text": 187,
           "code": 154,
-          "music": 169,
-          "marketing": 126
+          "music": 171,
+          "marketing": 127
         }
       }
     },
     "newest_disclosed": [
+      {
+        "appid": 5853290,
+        "name": "Crown and Claim",
+        "release_date": "2027-01-02",
+        "price_usd": 4.49,
+        "genres": [
+          "Indie",
+          "RPG",
+          "Strategy"
+        ],
+        "disclosure_snippet": "Concept art, bugfixing, some ingame images. No AI is used during gameplay.",
+        "steam_url": "https://store.steampowered.com/app/5853290/"
+      },
+      {
+        "appid": 5176190,
+        "name": "Rasante",
+        "release_date": "2027-01-02",
+        "price_usd": 0.0,
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie",
+          "Free To Play",
+          "Early Access"
+        ],
+        "disclosure_snippet": "Rasante uses AI in part of its content. The story scene illustrations, character portraits and backgrounds were created with image generation tools; some cinematics with video generation; and the music with audio generation. All of that material was directed, selected and adjusted for the game by its author. The story, dialogue, song lyrics, characters and game design are human work, based on research into the 1982 Malvinas/Falklands War: most of the events, dates, weapons, aircraft and ships in",
+        "steam_url": "https://store.steampowered.com/app/5176190/"
+      },
       {
         "appid": 5886090,
         "name": "HEXUNA",
@@ -858,33 +892,6 @@
         ],
         "disclosure_snippet": "We used generative tools to create some artwork, promotional material, and to help write game text. These assets are prepared during development. No AI content is generated during play.",
         "steam_url": "https://store.steampowered.com/app/5674150/"
-      },
-      {
-        "appid": 5672320,
-        "name": "Mine Puncher",
-        "release_date": "2027-01-01",
-        "price_usd": 3.95,
-        "genres": [
-          "Action",
-          "Casual",
-          "Indie",
-          "Simulation"
-        ],
-        "disclosure_snippet": "Generative AI tools were used during development to create pre-made content, all of it reviewed and edited by the developer: 3D models (tools, vacuums, treasures, miners and props), 2D art (interface icons, illustrations, logo and store artwork), the intro video and the cinematic trailer, sound effects and short voice clips, the trailer music, and the translations of the game. AI coding assistance was also used. Nothing is generated by AI while you play.",
-        "steam_url": "https://store.steampowered.com/app/5672320/"
-      },
-      {
-        "appid": 5654130,
-        "name": "Crunchy Squishy Factory",
-        "release_date": "2027-01-01",
-        "price_usd": 8.09,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation"
-        ],
-        "disclosure_snippet": "This game uses generative AI tools during development, and all AI-generated content was reviewed, selected, and edited by the developer before being included in the game. Some 3D models and textures, such as the machines, furniture, and decorations, were created with AI and then adjusted and optimized by the developer. The photos attached to in-game emails and other illustrations were generated with AI and edited by the developer. The background music was generated with AI and selected and edite",
-        "steam_url": "https://store.steampowered.com/app/5654130/"
       }
     ]
   }
