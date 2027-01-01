@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:05:49.370090+00:00",
+  "generated_at": "2027-01-01T00:18:35.476299+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -208,6 +208,18 @@
           "share_pct": null
         }
       ],
+      "median_price_paid": 4.99,
+      "free_share_pct": 12.1,
+      "price_basis": {
+        "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
+        "window_days": 30,
+        "window_start": "2026-12-03",
+        "window_end": "2027-01-01",
+        "counted_games": 587,
+        "paid_games": 516,
+        "free_games": 71,
+        "unknown_price_games": 0
+      },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
         "disclosed_total": 395,

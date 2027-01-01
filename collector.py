@@ -24,9 +24,9 @@ Usage: python3 collector.py [--limit 200] [--delay 1.0] [--out data.json]
            --limit 9000 --start-offset 0 --state-out backfill-state.json
            (backfill a release-date window; resumable via next_offset)
 """
-import argparse, html as htmlmod, json, re, sqlite3, sys, time
+import argparse, html as htmlmod, json, re, sqlite3, statistics, sys, time
 import urllib.error, urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 UA = "NightShiftTools-SteamAITracker/1.0 (+https://nightshifttools.github.io/)"
@@ -219,6 +219,24 @@ def build_breakdowns(counted, disclosed):
     for b in by_price.values():
         b["share_pct"] = share(b["disclosed"], b["checked"])
 
+    # Price of admission: last 30 days ending on the latest daily date.
+    latest_date = max((a["release_date"] for a in counted), default=None)
+    if latest_date:
+        window_end = date.fromisoformat(latest_date)
+        window_start = window_end - timedelta(days=29)
+        recent = [a for a in counted
+                  if window_start.isoformat() <= a["release_date"] <= latest_date]
+    else:
+        window_start = window_end = None
+        recent = []
+    paid_prices = [a["price_usd"] for a in recent
+                   if a["price_usd"] is not None and a["price_usd"] > 0]
+    free_games = sum(1 for a in recent if a["price_usd"] == 0)
+    unknown_price = sum(1 for a in recent if a["price_usd"] is None)
+    median_price_paid = (round(statistics.median(paid_prices), 2)
+                         if paid_prices else None)
+    free_share_pct = share(free_games, len(recent))
+
     with_snippet = [a for a in disclosed if a["disclosure_snippet"]]
     mentions = {kw: sum(1 for a in with_snippet
                         if re.search(pat, a["disclosure_snippet"], re.I))
@@ -232,6 +250,21 @@ def build_breakdowns(counted, disclosed):
         "by_genre": sorted(by_genre.values(),
                            key=lambda g: (-g["checked"], g["genre"])),
         "by_price_band": [by_price[band] for band in PRICE_BANDS],
+        "median_price_paid": median_price_paid,
+        "free_share_pct": free_share_pct,
+        "price_basis": {
+            "note": ("Median of price_usd > 0 and free share among counted "
+                     "released games in the last 30 days ending on the "
+                     "latest daily date (inclusive). Free share denominator "
+                     "is all counted games in the window."),
+            "window_days": 30,
+            "window_start": window_start.isoformat() if window_start else None,
+            "window_end": window_end.isoformat() if window_end else None,
+            "counted_games": len(recent),
+            "paid_games": len(paid_prices),
+            "free_games": free_games,
+            "unknown_price_games": unknown_price,
+        },
         "disclosure_keyword_mentions": {
             "note": ("Games whose disclosure text mentions each theme; one "
                      "game can mention several. Denominator is disclosed "
