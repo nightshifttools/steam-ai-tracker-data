@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:06:30.145167+00:00",
+  "generated_at": "2027-01-01T09:12:31.401517+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
