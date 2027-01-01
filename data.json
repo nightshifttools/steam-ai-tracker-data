@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:51:07.531309+00:00",
+  "generated_at": "2027-01-01T22:52:00.637482+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,23 +9,23 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 800,
-      "ai_disclosed": 532,
+      "checked_released_games": 805,
+      "ai_disclosed": 535,
       "disclosed_share_pct": 66.5,
-      "unknown_or_unreleased": 509
+      "unknown_or_unreleased": 515
     },
     "daily": [
       {
         "date": "2027-01-02",
-        "checked": 2,
-        "disclosed": 2,
+        "checked": 3,
+        "disclosed": 3,
         "share_pct": 100.0
       },
       {
         "date": "2027-01-01",
-        "checked": 155,
-        "disclosed": 100,
-        "share_pct": 64.5
+        "checked": 159,
+        "disclosed": 102,
+        "share_pct": 64.2
       },
       {
         "date": "2026-12-31",
@@ -57,15 +57,15 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 600,
-          "disclosed": 404,
-          "share_pct": 67.3
+          "checked": 603,
+          "disclosed": 405,
+          "share_pct": 67.2
         },
         {
           "genre": "Casual",
-          "checked": 424,
+          "checked": 425,
           "disclosed": 283,
-          "share_pct": 66.7
+          "share_pct": 66.6
         },
         {
           "genre": "Simulation",
@@ -75,39 +75,39 @@
         },
         {
           "genre": "Action",
-          "checked": 237,
-          "disclosed": 159,
-          "share_pct": 67.1
+          "checked": 238,
+          "disclosed": 160,
+          "share_pct": 67.2
         },
         {
           "genre": "Strategy",
-          "checked": 205,
+          "checked": 206,
           "disclosed": 144,
-          "share_pct": 70.2
+          "share_pct": 69.9
         },
         {
           "genre": "Adventure",
-          "checked": 170,
-          "disclosed": 110,
-          "share_pct": 64.7
+          "checked": 172,
+          "disclosed": 111,
+          "share_pct": 64.5
         },
         {
           "genre": "Early Access",
-          "checked": 130,
+          "checked": 131,
           "disclosed": 91,
-          "share_pct": 70.0
+          "share_pct": 69.5
         },
         {
           "genre": "RPG",
-          "checked": 113,
-          "disclosed": 78,
-          "share_pct": 69.0
+          "checked": 114,
+          "disclosed": 79,
+          "share_pct": 69.3
         },
         {
           "genre": "Free To Play",
-          "checked": 94,
-          "disclosed": 59,
-          "share_pct": 62.8
+          "checked": 95,
+          "disclosed": 60,
+          "share_pct": 63.2
         },
         {
           "genre": "Sports",
@@ -191,21 +191,21 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 95,
-          "disclosed": 59,
-          "share_pct": 62.1
+          "checked": 96,
+          "disclosed": 60,
+          "share_pct": 62.5
         },
         {
           "band": "Under $5",
-          "checked": 372,
-          "disclosed": 248,
+          "checked": 375,
+          "disclosed": 250,
           "share_pct": 66.7
         },
         {
           "band": "$5-15",
-          "checked": 307,
+          "checked": 308,
           "disclosed": 206,
-          "share_pct": 67.1
+          "share_pct": 66.9
         },
         {
           "band": "Over $15",
@@ -227,23 +227,23 @@
         "window_days": 30,
         "window_start": "2026-12-04",
         "window_end": "2027-01-02",
-        "counted_games": 800,
-        "paid_games": 705,
-        "free_games": 95,
+        "counted_games": 805,
+        "paid_games": 709,
+        "free_games": 96,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 532,
-        "disclosed_with_snippet": 532,
+        "disclosed_total": 535,
+        "disclosed_with_snippet": 535,
         "mentions": {
-          "art": 404,
+          "art": 406,
           "audio": 177,
-          "voice": 66,
-          "text": 187,
+          "voice": 67,
+          "text": 189,
           "code": 154,
-          "music": 171,
-          "marketing": 127
+          "music": 172,
+          "marketing": 128
         }
       }
     },
@@ -260,6 +260,17 @@
         ],
         "disclosure_snippet": "Concept art, bugfixing, some ingame images. No AI is used during gameplay.",
         "steam_url": "https://store.steampowered.com/app/5853290/"
+      },
+      {
+        "appid": 5678500,
+        "name": "Around the World with Seoha",
+        "release_date": "2027-01-02",
+        "price_usd": 4.99,
+        "genres": [
+          "Adventure"
+        ],
+        "disclosure_snippet": "During development, we used generative tools for selected game and store artwork, dialogue, and translations. Some voice lines were synthesized. Our team selected and edited these assets for the game and its promotional materials.",
+        "steam_url": "https://store.steampowered.com/app/5678500/"
       },
       {
         "appid": 5176190,
@@ -879,19 +890,6 @@
         ],
         "disclosure_snippet": "How was artificial intelligence used in the development of Octo Reticula? AI was used only for the creation Aleese Clark's voice in the audios. But to be clear, her audio content, the words she is speaking, was written by human developers, not AI. Otherwise, all other aspects of the game\u2019s content was created by human developers, including all the designs, questions and answers. Some AI websites were used to find IT solutions.",
         "steam_url": "https://store.steampowered.com/app/5676320/"
-      },
-      {
-        "appid": 5674150,
-        "name": "American Craps",
-        "release_date": "2027-01-01",
-        "price_usd": 14.99,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation"
-        ],
-        "disclosure_snippet": "We used generative tools to create some artwork, promotional material, and to help write game text. These assets are prepared during development. No AI content is generated during play.",
-        "steam_url": "https://store.steampowered.com/app/5674150/"
       }
     ]
   }
