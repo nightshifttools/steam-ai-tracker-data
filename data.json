@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:21:43.632175+00:00",
+  "generated_at": "2027-01-02T03:01:10.503636+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,10 +9,10 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 814,
-      "ai_disclosed": 541,
-      "disclosed_share_pct": 66.5,
-      "unknown_or_unreleased": 536
+      "checked_released_games": 819,
+      "ai_disclosed": 543,
+      "disclosed_share_pct": 66.3,
+      "unknown_or_unreleased": 543
     },
     "daily": [
       {
@@ -23,9 +23,9 @@
       },
       {
         "date": "2027-01-01",
-        "checked": 168,
-        "disclosed": 108,
-        "share_pct": 64.3
+        "checked": 173,
+        "disclosed": 110,
+        "share_pct": 63.6
       },
       {
         "date": "2026-12-31",
@@ -57,33 +57,33 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 609,
-          "disclosed": 409,
-          "share_pct": 67.2
-        },
-        {
-          "genre": "Casual",
-          "checked": 430,
-          "disclosed": 288,
+          "checked": 613,
+          "disclosed": 411,
           "share_pct": 67.0
         },
         {
+          "genre": "Casual",
+          "checked": 434,
+          "disclosed": 290,
+          "share_pct": 66.8
+        },
+        {
           "genre": "Simulation",
-          "checked": 247,
-          "disclosed": 179,
-          "share_pct": 72.5
+          "checked": 248,
+          "disclosed": 180,
+          "share_pct": 72.6
         },
         {
           "genre": "Action",
-          "checked": 243,
+          "checked": 244,
           "disclosed": 164,
-          "share_pct": 67.5
+          "share_pct": 67.2
         },
         {
           "genre": "Strategy",
-          "checked": 208,
-          "disclosed": 144,
-          "share_pct": 69.2
+          "checked": 210,
+          "disclosed": 145,
+          "share_pct": 69.0
         },
         {
           "genre": "Adventure",
@@ -99,21 +99,21 @@
         },
         {
           "genre": "RPG",
-          "checked": 115,
-          "disclosed": 80,
-          "share_pct": 69.6
+          "checked": 116,
+          "disclosed": 81,
+          "share_pct": 69.8
         },
         {
           "genre": "Free To Play",
-          "checked": 95,
-          "disclosed": 60,
-          "share_pct": 63.2
+          "checked": 96,
+          "disclosed": 61,
+          "share_pct": 63.5
         },
         {
           "genre": "Sports",
-          "checked": 32,
+          "checked": 33,
           "disclosed": 21,
-          "share_pct": 65.6
+          "share_pct": 63.6
         },
         {
           "genre": "Massively Multiplayer",
@@ -191,21 +191,21 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 96,
-          "disclosed": 60,
-          "share_pct": 62.5
+          "checked": 97,
+          "disclosed": 61,
+          "share_pct": 62.9
         },
         {
           "band": "Under $5",
-          "checked": 380,
-          "disclosed": 252,
-          "share_pct": 66.3
+          "checked": 381,
+          "disclosed": 253,
+          "share_pct": 66.4
         },
         {
           "band": "$5-15",
-          "checked": 311,
+          "checked": 314,
           "disclosed": 209,
-          "share_pct": 67.2
+          "share_pct": 66.6
         },
         {
           "band": "Over $15",
@@ -227,21 +227,21 @@
         "window_days": 30,
         "window_start": "2026-12-04",
         "window_end": "2027-01-02",
-        "counted_games": 814,
-        "paid_games": 718,
-        "free_games": 96,
+        "counted_games": 819,
+        "paid_games": 722,
+        "free_games": 97,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 541,
-        "disclosed_with_snippet": 541,
+        "disclosed_total": 543,
+        "disclosed_with_snippet": 543,
         "mentions": {
           "art": 410,
           "audio": 179,
           "voice": 68,
           "text": 190,
-          "code": 156,
+          "code": 157,
           "music": 173,
           "marketing": 130
         }
