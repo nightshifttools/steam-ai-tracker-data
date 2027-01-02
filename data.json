@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:09:34.904911+00:00",
+  "generated_at": "2027-01-02T08:58:16.782288+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,17 +9,17 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 832,
-      "ai_disclosed": 552,
-      "disclosed_share_pct": 66.3,
-      "unknown_or_unreleased": 557
+      "checked_released_games": 837,
+      "ai_disclosed": 556,
+      "disclosed_share_pct": 66.4,
+      "unknown_or_unreleased": 559
     },
     "daily": [
       {
         "date": "2027-01-02",
-        "checked": 4,
-        "disclosed": 4,
-        "share_pct": 100.0
+        "checked": 9,
+        "disclosed": 8,
+        "share_pct": 88.9
       },
       {
         "date": "2027-01-01",
@@ -57,15 +57,21 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 621,
-          "disclosed": 416,
+          "checked": 625,
+          "disclosed": 419,
           "share_pct": 67.0
         },
         {
           "genre": "Casual",
-          "checked": 436,
-          "disclosed": 292,
-          "share_pct": 67.0
+          "checked": 439,
+          "disclosed": 295,
+          "share_pct": 67.2
+        },
+        {
+          "genre": "Simulation",
+          "checked": 254,
+          "disclosed": 185,
+          "share_pct": 72.8
         },
         {
           "genre": "Action",
@@ -74,28 +80,22 @@
           "share_pct": 66.9
         },
         {
-          "genre": "Simulation",
-          "checked": 251,
-          "disclosed": 183,
-          "share_pct": 72.9
-        },
-        {
           "genre": "Strategy",
-          "checked": 215,
-          "disclosed": 149,
-          "share_pct": 69.3
+          "checked": 216,
+          "disclosed": 150,
+          "share_pct": 69.4
         },
         {
           "genre": "Adventure",
-          "checked": 176,
-          "disclosed": 115,
-          "share_pct": 65.3
+          "checked": 178,
+          "disclosed": 117,
+          "share_pct": 65.7
         },
         {
           "genre": "Early Access",
-          "checked": 135,
+          "checked": 136,
           "disclosed": 92,
-          "share_pct": 68.1
+          "share_pct": 67.6
         },
         {
           "genre": "RPG",
@@ -111,9 +111,9 @@
         },
         {
           "genre": "Sports",
-          "checked": 33,
-          "disclosed": 21,
-          "share_pct": 63.6
+          "checked": 34,
+          "disclosed": 22,
+          "share_pct": 64.7
         },
         {
           "genre": "Massively Multiplayer",
@@ -197,21 +197,21 @@
         },
         {
           "band": "Under $5",
-          "checked": 388,
-          "disclosed": 258,
-          "share_pct": 66.5
+          "checked": 389,
+          "disclosed": 259,
+          "share_pct": 66.6
         },
         {
           "band": "$5-15",
-          "checked": 319,
-          "disclosed": 213,
-          "share_pct": 66.8
+          "checked": 322,
+          "disclosed": 216,
+          "share_pct": 67.1
         },
         {
           "band": "Over $15",
-          "checked": 27,
+          "checked": 28,
           "disclosed": 20,
-          "share_pct": 74.1
+          "share_pct": 71.4
         },
         {
           "band": "Unknown",
@@ -221,28 +221,28 @@
         }
       ],
       "median_price_paid": 4.99,
-      "free_share_pct": 11.8,
+      "free_share_pct": 11.7,
       "price_basis": {
         "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
         "window_days": 30,
         "window_start": "2026-12-04",
         "window_end": "2027-01-02",
-        "counted_games": 832,
-        "paid_games": 734,
+        "counted_games": 837,
+        "paid_games": 739,
         "free_games": 98,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 552,
-        "disclosed_with_snippet": 552,
+        "disclosed_total": 556,
+        "disclosed_with_snippet": 556,
         "mentions": {
-          "art": 417,
-          "audio": 182,
+          "art": 418,
+          "audio": 184,
           "voice": 68,
           "text": 193,
-          "code": 159,
-          "music": 176,
+          "code": 160,
+          "music": 178,
           "marketing": 135
         }
       }
@@ -262,6 +262,21 @@
         "steam_url": "https://store.steampowered.com/app/5874470/"
       },
       {
+        "appid": 5859240,
+        "name": "SCORE80 -Continue-",
+        "release_date": "2027-01-02",
+        "price_usd": 1.99,
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "disclosure_snippet": "AI is used to create the in-game background music (BGM), user interface (UI), and illustrations.",
+        "steam_url": "https://store.steampowered.com/app/5859240/"
+      },
+      {
         "appid": 5853290,
         "name": "Crown and Claim",
         "release_date": "2027-01-02",
@@ -273,6 +288,18 @@
         ],
         "disclosure_snippet": "Concept art, bugfixing, some ingame images. No AI is used during gameplay.",
         "steam_url": "https://store.steampowered.com/app/5853290/"
+      },
+      {
+        "appid": 5830470,
+        "name": "The Earth Is a Cube",
+        "release_date": "2027-01-02",
+        "price_usd": 8.49,
+        "genres": [
+          "Casual",
+          "Indie"
+        ],
+        "disclosure_snippet": "This game used AI tools for coding assistance, sound, UI and translation. No generative AI runs while you play.",
+        "steam_url": "https://store.steampowered.com/app/5830470/"
       },
       {
         "appid": 5678500,
@@ -299,6 +326,31 @@
         ],
         "disclosure_snippet": "Rasante uses AI in part of its content. The story scene illustrations, character portraits and backgrounds were created with image generation tools; some cinematics with video generation; and the music with audio generation. All of that material was directed, selected and adjusted for the game by its author. The story, dialogue, song lyrics, characters and game design are human work, based on research into the 1982 Malvinas/Falklands War: most of the events, dates, weapons, aircraft and ships in",
         "steam_url": "https://store.steampowered.com/app/5176190/"
+      },
+      {
+        "appid": 4938590,
+        "name": "IN",
+        "release_date": "2027-01-02",
+        "price_usd": 5.99,
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Simulation"
+        ],
+        "disclosure_snippet": "Webcoding",
+        "steam_url": "https://store.steampowered.com/app/4938590/"
+      },
+      {
+        "appid": 2998570,
+        "name": "Oops & Hoops",
+        "release_date": "2027-01-02",
+        "price_usd": 10.49,
+        "genres": [
+          "Casual",
+          "Sports"
+        ],
+        "disclosure_snippet": "Some of the game's content was made with help from generative AI tools. This includes some court and arena environments, player hairstyles, and the scenes shown in the splash screens. All of it was directed, reviewed and edited by our developer. Characters, sounds, interface art and music come from licensed asset packs and artists. The game doesn't generate any content with AI while you play.",
+        "steam_url": "https://store.steampowered.com/app/2998570/"
       },
       {
         "appid": 5886090,
@@ -836,56 +888,6 @@
         ],
         "disclosure_snippet": "Generative AI was used for some 3D models, dialogue localization, and prerecorded voices. During play, local speech recognition lets fish react to what you say into your microphone and answer out loud. Qwen3-TTS can synthesize their voices locally. The game's AI Director reacts to your crew's actions and triggers anomalies.",
         "steam_url": "https://store.steampowered.com/app/5780960/"
-      },
-      {
-        "appid": 5776060,
-        "name": "Backseat Hero",
-        "release_date": "2027-01-01",
-        "price_usd": 10.0,
-        "genres": [
-          "Indie",
-          "RPG",
-          "Strategy"
-        ],
-        "disclosure_snippet": "Most of the game's art (character and enemy sprites, hero skins, backgrounds, icons, the interface frames and the logo) was generated with AI image tools, then edited, cleaned up and assembled by the developer. The store artwork and the studio logo were also made with an AI image model. The music and the sound effects were generated with ElevenLabs, then chosen, trimmed and mixed by the developer. The trailer's music was generated with ACE-Step, an AI music model. The in-game text and the code w",
-        "steam_url": "https://store.steampowered.com/app/5776060/"
-      },
-      {
-        "appid": 5768570,
-        "name": "Tamozhnia Simulator",
-        "release_date": "2027-01-01",
-        "price_usd": 4.49,
-        "genres": [
-          "Indie",
-          "Simulation"
-        ],
-        "disclosure_snippet": "Generative AI tools were used to help create the game's art, music and voices, as well as some in-game text, the store page text and its translations. All of this content was made before release. The game does not generate any AI content while you play.",
-        "steam_url": "https://store.steampowered.com/app/5768570/"
-      },
-      {
-        "appid": 5763600,
-        "name": "Blackout",
-        "release_date": "2027-01-01",
-        "price_usd": 9.99,
-        "genres": [
-          "Action",
-          "Indie"
-        ],
-        "disclosure_snippet": "Generative AI was used to create some of the artwork and audio included in the game, as well as marketing artwork for the store page. No AI content is generated during gameplay.",
-        "steam_url": "https://store.steampowered.com/app/5763600/"
-      },
-      {
-        "appid": 5733960,
-        "name": "Pair Power Party Plot",
-        "release_date": "2027-01-01",
-        "price_usd": 3.59,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Strategy"
-        ],
-        "disclosure_snippet": "Claude Code was used as an assistant AI for programming tasks, code-generated assets and localization.",
-        "steam_url": "https://store.steampowered.com/app/5733960/"
       }
     ]
   }
