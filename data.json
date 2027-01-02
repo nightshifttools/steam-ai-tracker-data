@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:01:10.503636+00:00",
+  "generated_at": "2027-01-02T04:02:33.859072+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,10 +9,10 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 819,
-      "ai_disclosed": 543,
+      "checked_released_games": 822,
+      "ai_disclosed": 545,
       "disclosed_share_pct": 66.3,
-      "unknown_or_unreleased": 543
+      "unknown_or_unreleased": 547
     },
     "daily": [
       {
@@ -23,8 +23,8 @@
       },
       {
         "date": "2027-01-01",
-        "checked": 173,
-        "disclosed": 110,
+        "checked": 176,
+        "disclosed": 112,
         "share_pct": 63.6
       },
       {
@@ -57,15 +57,15 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 613,
-          "disclosed": 411,
+          "checked": 615,
+          "disclosed": 412,
           "share_pct": 67.0
         },
         {
           "genre": "Casual",
-          "checked": 434,
-          "disclosed": 290,
-          "share_pct": 66.8
+          "checked": 435,
+          "disclosed": 291,
+          "share_pct": 66.9
         },
         {
           "genre": "Simulation",
@@ -75,21 +75,21 @@
         },
         {
           "genre": "Action",
-          "checked": 244,
-          "disclosed": 164,
-          "share_pct": 67.2
+          "checked": 246,
+          "disclosed": 165,
+          "share_pct": 67.1
         },
         {
           "genre": "Strategy",
-          "checked": 210,
-          "disclosed": 145,
-          "share_pct": 69.0
+          "checked": 211,
+          "disclosed": 146,
+          "share_pct": 69.2
         },
         {
           "genre": "Adventure",
-          "checked": 173,
-          "disclosed": 112,
-          "share_pct": 64.7
+          "checked": 174,
+          "disclosed": 113,
+          "share_pct": 64.9
         },
         {
           "genre": "Early Access",
@@ -99,15 +99,15 @@
         },
         {
           "genre": "RPG",
-          "checked": 116,
-          "disclosed": 81,
-          "share_pct": 69.8
+          "checked": 117,
+          "disclosed": 82,
+          "share_pct": 70.1
         },
         {
           "genre": "Free To Play",
-          "checked": 96,
+          "checked": 97,
           "disclosed": 61,
-          "share_pct": 63.5
+          "share_pct": 62.9
         },
         {
           "genre": "Sports",
@@ -191,21 +191,21 @@
       "by_price_band": [
         {
           "band": "Free",
-          "checked": 97,
+          "checked": 98,
           "disclosed": 61,
-          "share_pct": 62.9
+          "share_pct": 62.2
         },
         {
           "band": "Under $5",
-          "checked": 381,
-          "disclosed": 253,
-          "share_pct": 66.4
+          "checked": 382,
+          "disclosed": 254,
+          "share_pct": 66.5
         },
         {
           "band": "$5-15",
-          "checked": 314,
-          "disclosed": 209,
-          "share_pct": 66.6
+          "checked": 315,
+          "disclosed": 210,
+          "share_pct": 66.7
         },
         {
           "band": "Over $15",
@@ -221,29 +221,29 @@
         }
       ],
       "median_price_paid": 4.99,
-      "free_share_pct": 11.8,
+      "free_share_pct": 11.9,
       "price_basis": {
         "note": "Median of price_usd > 0 and free share among counted released games in the last 30 days ending on the latest daily date (inclusive). Free share denominator is all counted games in the window.",
         "window_days": 30,
         "window_start": "2026-12-04",
         "window_end": "2027-01-02",
-        "counted_games": 819,
-        "paid_games": 722,
-        "free_games": 97,
+        "counted_games": 822,
+        "paid_games": 724,
+        "free_games": 98,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 543,
-        "disclosed_with_snippet": 543,
+        "disclosed_total": 545,
+        "disclosed_with_snippet": 545,
         "mentions": {
-          "art": 410,
+          "art": 411,
           "audio": 179,
           "voice": 68,
           "text": 190,
-          "code": 157,
-          "music": 173,
-          "marketing": 130
+          "code": 158,
+          "music": 174,
+          "marketing": 131
         }
       }
     },
@@ -700,6 +700,17 @@
         "steam_url": "https://store.steampowered.com/app/5817550/"
       },
       {
+        "appid": 5807970,
+        "name": "Three Kingdoms Defense",
+        "release_date": "2027-01-01",
+        "price_usd": 8.99,
+        "genres": [
+          "Strategy"
+        ],
+        "disclosure_snippet": "Generative AI was used during development to help create some officer illustrations, backgrounds, combat-effect graphics, background music, and draft translations for the Steam store page. The game does not generate content with generative AI during gameplay.",
+        "steam_url": "https://store.steampowered.com/app/5807970/"
+      },
+      {
         "appid": 5794520,
         "name": "Blunder Begone!",
         "release_date": "2027-01-01",
@@ -880,18 +891,6 @@
         ],
         "disclosure_snippet": "Some of the game's artwork (fish and decoration sprites, icons, backgrounds, interface elements, loading screen), our store artwork and the achievement icons were created with the help of AI image-generation tools and then selected, edited and integrated by our team. The French, Polish and German texts (and parts of the English text) were translated with AI assistance and reviewed. No AI generates content while the game is running.",
         "steam_url": "https://store.steampowered.com/app/5705110/"
-      },
-      {
-        "appid": 5687680,
-        "name": "Steel Syndicate",
-        "release_date": "2027-01-01",
-        "price_usd": 1.19,
-        "genres": [
-          "Action",
-          "Simulation"
-        ],
-        "disclosure_snippet": "AI tools were used to create some of the 3D models, the sound effects and the game's translations. All content was directed and reviewed by the developer. The game does not generate AI content while you play.",
-        "steam_url": "https://store.steampowered.com/app/5687680/"
       }
     ]
   }
