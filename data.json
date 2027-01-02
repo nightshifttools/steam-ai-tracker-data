@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:02:33.859072+00:00",
+  "generated_at": "2027-01-02T05:00:42.255421+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,10 +9,10 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 822,
-      "ai_disclosed": 545,
-      "disclosed_share_pct": 66.3,
-      "unknown_or_unreleased": 547
+      "checked_released_games": 826,
+      "ai_disclosed": 549,
+      "disclosed_share_pct": 66.5,
+      "unknown_or_unreleased": 553
     },
     "daily": [
       {
@@ -23,9 +23,9 @@
       },
       {
         "date": "2027-01-01",
-        "checked": 176,
-        "disclosed": 112,
-        "share_pct": 63.6
+        "checked": 180,
+        "disclosed": 116,
+        "share_pct": 64.4
       },
       {
         "date": "2026-12-31",
@@ -57,9 +57,9 @@
       "by_genre": [
         {
           "genre": "Indie",
-          "checked": 615,
-          "disclosed": 412,
-          "share_pct": 67.0
+          "checked": 618,
+          "disclosed": 415,
+          "share_pct": 67.2
         },
         {
           "genre": "Casual",
@@ -69,27 +69,27 @@
         },
         {
           "genre": "Simulation",
-          "checked": 248,
-          "disclosed": 180,
-          "share_pct": 72.6
+          "checked": 249,
+          "disclosed": 181,
+          "share_pct": 72.7
         },
         {
           "genre": "Action",
-          "checked": 246,
-          "disclosed": 165,
-          "share_pct": 67.1
+          "checked": 248,
+          "disclosed": 167,
+          "share_pct": 67.3
         },
         {
           "genre": "Strategy",
-          "checked": 211,
-          "disclosed": 146,
-          "share_pct": 69.2
+          "checked": 212,
+          "disclosed": 147,
+          "share_pct": 69.3
         },
         {
           "genre": "Adventure",
-          "checked": 174,
-          "disclosed": 113,
-          "share_pct": 64.9
+          "checked": 176,
+          "disclosed": 115,
+          "share_pct": 65.3
         },
         {
           "genre": "Early Access",
@@ -99,9 +99,9 @@
         },
         {
           "genre": "RPG",
-          "checked": 117,
-          "disclosed": 82,
-          "share_pct": 70.1
+          "checked": 118,
+          "disclosed": 83,
+          "share_pct": 70.3
         },
         {
           "genre": "Free To Play",
@@ -197,15 +197,15 @@
         },
         {
           "band": "Under $5",
-          "checked": 382,
-          "disclosed": 254,
-          "share_pct": 66.5
+          "checked": 384,
+          "disclosed": 256,
+          "share_pct": 66.7
         },
         {
           "band": "$5-15",
-          "checked": 315,
-          "disclosed": 210,
-          "share_pct": 66.7
+          "checked": 317,
+          "disclosed": 212,
+          "share_pct": 66.9
         },
         {
           "band": "Over $15",
@@ -227,23 +227,23 @@
         "window_days": 30,
         "window_start": "2026-12-04",
         "window_end": "2027-01-02",
-        "counted_games": 822,
-        "paid_games": 724,
+        "counted_games": 826,
+        "paid_games": 728,
         "free_games": 98,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 545,
-        "disclosed_with_snippet": 545,
+        "disclosed_total": 549,
+        "disclosed_with_snippet": 549,
         "mentions": {
-          "art": 411,
-          "audio": 179,
+          "art": 415,
+          "audio": 181,
           "voice": 68,
-          "text": 190,
+          "text": 192,
           "code": 158,
-          "music": 174,
-          "marketing": 131
+          "music": 175,
+          "marketing": 134
         }
       }
     },
@@ -533,6 +533,20 @@
         "steam_url": "https://store.steampowered.com/app/5849640/"
       },
       {
+        "appid": 5845530,
+        "name": "Dungeon Agents",
+        "release_date": "2027-01-01",
+        "price_usd": 2.99,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "disclosure_snippet": "Generative AI tools were used during development to create some illustrations, title graphics and source footage for character animations. The resulting artwork and animation frames were selected and prepared before being included in the game. Generative tools also contributed to promotional artwork and the trailer soundtrack. The game does not generate text, images or audio during play.",
+        "steam_url": "https://store.steampowered.com/app/5845530/"
+      },
+      {
         "appid": 5844560,
         "name": "Neat Streets",
         "release_date": "2027-01-01",
@@ -711,6 +725,17 @@
         "steam_url": "https://store.steampowered.com/app/5807970/"
       },
       {
+        "appid": 5801800,
+        "name": "\u5c0f\u5c0f\u5192\u9669\u6751",
+        "release_date": "2027-01-01",
+        "price_usd": 2.99,
+        "genres": [
+          "Strategy"
+        ],
+        "disclosure_snippet": "Generative AI was used to assist with the creation of some visual assets and localization during development. All AI-assisted content has been reviewed and refined by the development team.",
+        "steam_url": "https://store.steampowered.com/app/5801800/"
+      },
+      {
         "appid": 5794520,
         "name": "Blunder Begone!",
         "release_date": "2027-01-01",
@@ -825,6 +850,18 @@
         "steam_url": "https://store.steampowered.com/app/5768570/"
       },
       {
+        "appid": 5763600,
+        "name": "Blackout",
+        "release_date": "2027-01-01",
+        "price_usd": 9.99,
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "disclosure_snippet": "Generative AI was used to create some of the artwork and audio included in the game, as well as marketing artwork for the store page. No AI content is generated during gameplay.",
+        "steam_url": "https://store.steampowered.com/app/5763600/"
+      },
+      {
         "appid": 5733960,
         "name": "Pair Power Party Plot",
         "release_date": "2027-01-01",
@@ -849,48 +886,6 @@
         ],
         "disclosure_snippet": "Generative AI tools were used during development to help create 3D models, icons, sound effects, music, and other visual and audio assets in the game. They were also used to help create the trailer and store artwork, and to assist with programming. These tools help speed up development, while the game\u2019s creator\u2014an engineer\u2014directs the work and reviews and refines the results. Assets and gameplay are tested throughout development to meet the game\u2019s quality standards and provide an enjoyable playe",
         "steam_url": "https://store.steampowered.com/app/5731980/"
-      },
-      {
-        "appid": 5717460,
-        "name": "Forge and Empire",
-        "release_date": "2027-01-01",
-        "price_usd": 4.24,
-        "genres": [
-          "Casual",
-          "Indie",
-          "RPG",
-          "Simulation"
-        ],
-        "disclosure_snippet": "Due to the unknown nature of art and asset packs, it is highly likely there are AI-generated elements in the product, so flagging for visibility.",
-        "steam_url": "https://store.steampowered.com/app/5717460/"
-      },
-      {
-        "appid": 5710800,
-        "name": "Jetsam",
-        "release_date": "2027-01-01",
-        "price_usd": 7.19,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Casual",
-          "Indie"
-        ],
-        "disclosure_snippet": "UI, icons, some SFX effects are made with AI",
-        "steam_url": "https://store.steampowered.com/app/5710800/"
-      },
-      {
-        "appid": 5705110,
-        "name": "Akviyo",
-        "release_date": "2027-01-01",
-        "price_usd": 0.0,
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simulation",
-          "Free To Play"
-        ],
-        "disclosure_snippet": "Some of the game's artwork (fish and decoration sprites, icons, backgrounds, interface elements, loading screen), our store artwork and the achievement icons were created with the help of AI image-generation tools and then selected, edited and integrated by our team. The French, Polish and German texts (and parts of the English text) were translated with AI assistance and reviewed. No AI generates content while the game is running.",
-        "steam_url": "https://store.steampowered.com/app/5705110/"
       }
     ]
   }
