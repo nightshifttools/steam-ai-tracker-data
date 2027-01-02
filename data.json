@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:17:03.700745+00:00",
+  "generated_at": "2027-01-02T08:09:34.904911+00:00",
   "methodology": "Collector checks Steam's newest releases daily; an app counts as AI-disclosed only when its store page carries the 'AI Generated Content Disclosure' section. Self-reported by developers; counts disclosed AI, not all AI. Unknown/failed parses are excluded, never guessed.",
   "snapshot_baseline": {
     "label": "Snapshot baseline, Dec 31, 2026 (pre-collector, reported figures)",
@@ -9,23 +9,23 @@
   },
   "live_collected": {
     "totals": {
-      "checked_released_games": 830,
-      "ai_disclosed": 550,
+      "checked_released_games": 832,
+      "ai_disclosed": 552,
       "disclosed_share_pct": 66.3,
-      "unknown_or_unreleased": 556
+      "unknown_or_unreleased": 557
     },
     "daily": [
       {
         "date": "2027-01-02",
-        "checked": 3,
-        "disclosed": 3,
+        "checked": 4,
+        "disclosed": 4,
         "share_pct": 100.0
       },
       {
         "date": "2027-01-01",
-        "checked": 184,
-        "disclosed": 117,
-        "share_pct": 63.6
+        "checked": 185,
+        "disclosed": 118,
+        "share_pct": 63.8
       },
       {
         "date": "2026-12-31",
@@ -63,9 +63,9 @@
         },
         {
           "genre": "Casual",
-          "checked": 435,
-          "disclosed": 291,
-          "share_pct": 66.9
+          "checked": 436,
+          "disclosed": 292,
+          "share_pct": 67.0
         },
         {
           "genre": "Action",
@@ -75,15 +75,15 @@
         },
         {
           "genre": "Simulation",
-          "checked": 250,
-          "disclosed": 182,
-          "share_pct": 72.8
+          "checked": 251,
+          "disclosed": 183,
+          "share_pct": 72.9
         },
         {
           "genre": "Strategy",
-          "checked": 213,
-          "disclosed": 147,
-          "share_pct": 69.0
+          "checked": 215,
+          "disclosed": 149,
+          "share_pct": 69.3
         },
         {
           "genre": "Adventure",
@@ -99,9 +99,9 @@
         },
         {
           "genre": "RPG",
-          "checked": 119,
-          "disclosed": 83,
-          "share_pct": 69.7
+          "checked": 120,
+          "disclosed": 84,
+          "share_pct": 70.0
         },
         {
           "genre": "Free To Play",
@@ -197,9 +197,9 @@
         },
         {
           "band": "Under $5",
-          "checked": 386,
-          "disclosed": 256,
-          "share_pct": 66.3
+          "checked": 388,
+          "disclosed": 258,
+          "share_pct": 66.5
         },
         {
           "band": "$5-15",
@@ -227,27 +227,40 @@
         "window_days": 30,
         "window_start": "2026-12-04",
         "window_end": "2027-01-02",
-        "counted_games": 830,
-        "paid_games": 732,
+        "counted_games": 832,
+        "paid_games": 734,
         "free_games": 98,
         "unknown_price_games": 0
       },
       "disclosure_keyword_mentions": {
         "note": "Games whose disclosure text mentions each theme; one game can mention several. Denominator is disclosed games with disclosure text.",
-        "disclosed_total": 550,
-        "disclosed_with_snippet": 550,
+        "disclosed_total": 552,
+        "disclosed_with_snippet": 552,
         "mentions": {
-          "art": 415,
-          "audio": 181,
+          "art": 417,
+          "audio": 182,
           "voice": 68,
-          "text": 192,
-          "code": 158,
-          "music": 175,
-          "marketing": 134
+          "text": 193,
+          "code": 159,
+          "music": 176,
+          "marketing": 135
         }
       }
     },
     "newest_disclosed": [
+      {
+        "appid": 5874470,
+        "name": "RichBound",
+        "release_date": "2027-01-02",
+        "price_usd": 3.49,
+        "genres": [
+          "Casual",
+          "RPG",
+          "Strategy"
+        ],
+        "disclosure_snippet": "RichBound utilizes generative AI to assist in the creation of certain game artwork, graphical assets, and promotional materials. AI-assisted content is reviewed and refined by the developer to ensure consistency with the game's creative direction and visual style.",
+        "steam_url": "https://store.steampowered.com/app/5874470/"
+      },
       {
         "appid": 5853290,
         "name": "Crown and Claim",
@@ -873,19 +886,6 @@
         ],
         "disclosure_snippet": "Claude Code was used as an assistant AI for programming tasks, code-generated assets and localization.",
         "steam_url": "https://store.steampowered.com/app/5733960/"
-      },
-      {
-        "appid": 5731980,
-        "name": "Ruckus Wars",
-        "release_date": "2027-01-01",
-        "price_usd": 8.39,
-        "genres": [
-          "Action",
-          "Casual",
-          "Indie"
-        ],
-        "disclosure_snippet": "Generative AI tools were used during development to help create 3D models, icons, sound effects, music, and other visual and audio assets in the game. They were also used to help create the trailer and store artwork, and to assist with programming. These tools help speed up development, while the game\u2019s creator\u2014an engineer\u2014directs the work and reviews and refines the results. Assets and gameplay are tested throughout development to meet the game\u2019s quality standards and provide an enjoyable playe",
-        "steam_url": "https://store.steampowered.com/app/5731980/"
       }
     ]
   }
